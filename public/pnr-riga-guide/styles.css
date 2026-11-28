@@ -327,6 +327,18 @@ a:focus-visible, summary:focus-visible {
   .badges a:hover { opacity: 0.8; }
 }
 
+/* Featured item (Christmas market) */
+.feature { margin-bottom: 48px; padding-bottom: 40px; border-bottom: 1px solid var(--rule); }
+.feature .ph { display: block; overflow: hidden; background: var(--rule); margin-bottom: 20px; }
+.feature .ph img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.feature .lead a { text-decoration-color: transparent; }
+.feature .lead a:hover { text-decoration-color: var(--orange); color: inherit; }
+.feature > p { max-width: 60ch; }
+.feature .hours { margin-top: 20px; }
+.feature .mapbox { margin-top: 0; border-top: 0; }
+.feature .mapbox .hours { margin-top: 4px; }
+.feature .wish { margin-top: 16px; font-weight: 600; }
+
 /* Good to know */
 .facts > div {
   display: grid;
