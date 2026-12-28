@@ -74,6 +74,7 @@ app/(frontend)/          the public site (own root layout)
 app/(payload)/           Payload admin + REST API (generated, don't edit)
 cms/collections/         CMS schema: Journal, CalendarEvents, Events, Partners, Media, Users
 cms/globals/             single pages: About, Contact, Privacy, Terms
+cms/components/          admin panel branding (logo, symbol), styled in app/(payload)/custom.scss
 cms/migrations/          database migrations (commit them)
 payload.config.ts        Payload config: Postgres, Blob storage, first-admin bootstrap
 lib/cms/                 server-side content queries used by pages

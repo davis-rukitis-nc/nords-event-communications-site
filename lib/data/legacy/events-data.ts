@@ -162,6 +162,32 @@ export const displayEvents: Event[] = [
     showOnHomepage: true,
   },
   {
+    // Texts are quoted from bestchampagnesommelier.com (rules and introduction).
+    id: "champagne-sommelier-grand-prix",
+    slug: "champagne-sommelier-grand-prix",
+    name: "Champagne Sommelier Grand Prix",
+    type: "Food & Drinks",
+    description:
+      "A groundbreaking, two-day event that crowns the World’s Best Champagne Sommelier - the world’s ultimate Champagne expert!",
+    image: "/images/events/champagne-sommelier-grand-prix.webp",
+    logo: "/images/logos/champagne-sommelier-grand-prix.svg",
+    startDate: "2027-04-01T12:00:00",
+    yearStarted: 2027,
+    officialSiteUrl: "https://www.bestchampagnesommelier.com/",
+    longDescription: [
+      "The inaugural Champagne Sommelier Grand Prix (CSGP) is a groundbreaking, two-day event that crowns the World’s Best Champagne Sommelier - the world’s ultimate Champagne expert! However, this isn't just another closed-door sommelier concours. For the first time on this scale, everyday champagne lovers can step out of the audience to test their own knowledge alongside world-class sommeliers and industry celebrities.",
+      "The Grand Prix features two distinct fields: 20 elite professional sommeliers competing for the Title, and 100 champagne enthusiasts joining the action!",
+      "The Champagne Sommelier Grand Prix in association with Liebherr. 1 – 3 April 2027, Hanzas Perons & other venues, Riga, Latvia.",
+    ].join("\n\n"),
+    brandColors: {
+      primary: "#3A3213",
+      secondary: "#F4EECE",
+      tertiary: "#F4B490",
+    },
+    showInNavigation: false,
+    showOnHomepage: true,
+  },
+  {
     id: "world-athletics-road-running-championships-riga23",
     slug: "world-athletics-riga23",
     name: "World Athletics Road Running Championships Riga23",

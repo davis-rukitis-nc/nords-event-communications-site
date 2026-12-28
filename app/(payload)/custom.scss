@@ -1,0 +1,23 @@
+// NECom branding for the admin panel (components: cms/components/Brand.tsx).
+
+.necom-logo,
+.necom-symbol {
+  display: block;
+  background-color: var(--theme-elevation-1000);
+  -webkit-mask: var(--necom-mark) center / contain no-repeat;
+  mask: var(--necom-mark) center / contain no-repeat;
+}
+
+.necom-logo {
+  --necom-mark: url("/logo-light.svg");
+  width: 220px;
+  max-width: 100%;
+  aspect-ratio: 701 / 203;
+}
+
+.necom-symbol {
+  --necom-mark: url("/symbol.svg");
+  // Fixed size: Payload's wrapper around the icon has no width of its own.
+  width: 18px;
+  height: 18px;
+}

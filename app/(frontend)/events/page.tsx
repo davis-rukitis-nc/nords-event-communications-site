@@ -32,8 +32,9 @@ export default async function EventsPage() {
       />
       <div className="bg-white pt-28 md:pt-36">
         <section className="mx-auto max-w-7xl px-6 lg:px-8">
+          {/* Fixed heights: opening the full calendar must not stretch the columns next to it. */}
           <div className="grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-8 lg:grid-cols-3 lg:gap-10">
-            <div className="flex flex-col justify-between gap-6 md:min-h-[300px]">
+            <div className="flex flex-col justify-between gap-6 md:h-[322px]">
               <h1 className="text-3xl font-bold tracking-tight text-neutral-950 md:text-4xl">Events that move Riga</h1>
               <p className="max-w-md text-sm leading-relaxed text-muted-foreground md:text-base">
                 Explore our world-class events, showcasing the team's expertise in creating unforgettable experiences and
@@ -48,7 +49,7 @@ export default async function EventsPage() {
               <EventCalendar events={upcoming} initialCount={4} />
             </div>
 
-            <div className="min-h-[260px] md:col-span-2 lg:col-span-1 lg:min-h-[300px]">
+            <div className="min-h-[260px] md:col-span-2 lg:col-span-1 lg:h-[322px]">
               <EventCountdown event={nextEvent} daysLeft={nextEvent ? daysUntil(nextEvent.start) : 0} />
             </div>
           </div>

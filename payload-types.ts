@@ -209,7 +209,7 @@ export interface CalendarEvent {
   start: string;
   start_tz: 'Europe/Riga';
   /**
-   * Optional. Without it, the entry stays listed for 3 hours after the start.
+   * Optional. Without it, the entry stays listed for 3 hours after the start (all day for all-day entries).
    */
   end?: string | null;
   end_tz?: 'Europe/Riga' | null;
@@ -220,7 +220,7 @@ export interface CalendarEvent {
   /**
    * Sets the colour dot.
    */
-  series: 'rwch' | 'pnr' | 'bwda' | 'rrm' | 'tba';
+  series: 'rwch' | 'pnr' | 'rwf' | 'bwda' | 'csgp' | 'rrm' | 'tba';
   /**
    * Where “↗” and “Learn more” go.
    */
@@ -256,6 +256,9 @@ export interface Event {
    * One-line summary for cards and menus.
    */
   description: string;
+  /**
+   * Separate paragraphs with an empty line.
+   */
   longDescription?: string | null;
   image: number | Media;
   /**

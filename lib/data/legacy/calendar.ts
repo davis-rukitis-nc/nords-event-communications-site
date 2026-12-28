@@ -2,7 +2,7 @@
 // Past entries drop off automatically once their end time has passed; pages revalidate hourly.
 // Times are local Riga time, written with their UTC offset (EET +02:00 / EEST +03:00).
 
-export type CalendarSeries = "rwch" | "pnr" | "bwda" | "rrm" | "tba"
+export type CalendarSeries = "rwch" | "pnr" | "rwf" | "bwda" | "csgp" | "rrm" | "tba"
 
 export interface CalendarEvent {
   id: string
@@ -23,6 +23,7 @@ export const TIME_ZONE = "Europe/Riga"
 
 const RWCH = "https://rigawinechampagne.lv/"
 const PNR = "https://pinknoiseriga.com/"
+const FIENTA = "https://fienta.com/"
 
 export const calendarEvents: CalendarEvent[] = [
   {
@@ -105,14 +106,95 @@ export const calendarEvents: CalendarEvent[] = [
     soldOut: true,
   },
   {
+    id: "unannounced-2027-03",
+    name: "Unannounced project",
+    start: "2027-03-20T00:00:00+02:00",
+    allDay: true,
+    series: "tba",
+    isToBeAnnounced: true,
+  },
+  {
+    id: "joshua-redman-2027",
+    name: "Joshua Redman – Pink Noise Riga Spring Session",
+    start: "2027-03-21T18:00:00+02:00",
+    venue: "Palladium Riga",
+    description: "Jazz saxophonist Joshua Redman at the Pink Noise Riga spring session.",
+    series: "pnr",
+    link: FIENTA + "joshua-redman-pink-noise-riga",
+  },
+  {
+    id: "rockstars-of-champagne-2027",
+    name: "Rockstars of Champagne",
+    start: "2027-03-31T18:00:00+03:00",
+    end: "2027-03-31T21:00:00+03:00",
+    venue: "VIETA",
+    description: "The Riga Wine & Champagne festival opening party, featuring Champagne’s cult growers.",
+    series: "rwch",
+    link: FIENTA + "rockstars-of-champagne",
+  },
+  {
+    id: "champagne-sommelier-grand-prix-2027",
+    name: "Champagne Sommelier Grand Prix",
+    start: "2027-04-01T00:00:00+03:00",
+    end: "2027-04-03T23:59:00+03:00",
+    allDay: true,
+    venue: "Hanzas Perons & other venues",
+    description:
+      "The inaugural Champagne Sommelier Grand Prix crowns the World’s Best Champagne Sommelier, with 20 elite professional sommeliers and 100 champagne enthusiasts competing during the Riga Wine & Champagne festival's Bubble Parade.",
+    series: "csgp",
+    link: "https://www.bestchampagnesommelier.com/",
+  },
+  {
+    id: "size-matters-2027",
+    name: "Size Matters",
+    start: "2027-04-01T18:00:00+03:00",
+    end: "2027-04-01T21:00:00+03:00",
+    venue: "Wine Collectors",
+    description: "An all-magnum evening and the opening of the Champagne Sommelier Grand Prix 2027.",
+    series: "rwch",
+    link: FIENTA + "size-matters",
+  },
+  {
+    id: "chefs-champagne-gala-dinner-2027",
+    name: "Chefs + Champagne Gala Dinner",
+    start: "2027-04-02T18:00:00+03:00",
+    end: "2027-04-02T22:00:00+03:00",
+    venue: "Hanzas Perons",
+    description:
+      "Five of Latvia’s leading chefs each prepare a dish, and the five professional Grand Prix finalists pair it with Champagne live on stage.",
+    series: "rwch",
+    link: FIENTA + "chefs-champagne-gala-dinner",
+  },
+  {
+    id: "bubble-parade-morning-2027",
+    name: "Bubble Parade: Morning Session",
+    start: "2027-04-03T11:00:00+03:00",
+    end: "2027-04-03T14:00:00+03:00",
+    venue: "Hanzas Perons",
+    description:
+      "The quieter, more intimate session of the Riga Wine & Champagne spring tasting, with the service rounds of the Champagne Sommelier Grand Prix finals.",
+    series: "rwch",
+    link: FIENTA + "bubble-parade-morning",
+  },
+  {
     id: "bubble-parade-2027",
-    name: "Burbuļu parāde (Bubble Parade)",
+    name: "Bubble Parade: Evening Session",
     start: "2027-04-03T17:00:00+03:00",
     end: "2027-04-03T23:00:00+03:00",
     venue: "Hanzas Perons",
     description: "The Riga Wine & Champagne spring tasting of sparkling wine and champagne.",
     series: "rwch",
-    link: RWCH,
+    link: FIENTA + "bubble-parade",
+  },
+  {
+    id: "silver-jubilee-vintage-2002-2027",
+    name: "The Silver Jubilee of Vintage 2002",
+    start: "2027-04-04T14:00:00+03:00",
+    end: "2027-04-04T18:00:00+03:00",
+    venue: "Riga",
+    description: "The closing lunch of the Riga Wine & Champagne spring session, dedicated to the Champagne vintage 2002.",
+    series: "rwch",
+    link: FIENTA + "the-silver-jubilee-of-vintage-2002",
   },
   {
     id: "rimi-riga-marathon-2027",
@@ -124,6 +206,16 @@ export const calendarEvents: CalendarEvent[] = [
     description: "The big annual running weekend in Riga.",
     series: "rrm",
     link: "https://rimirigamarathon.com/",
+  },
+  {
+    id: "riga-whisky-friends-2027",
+    name: "Riga Whisky & Friends",
+    start: "2027-09-11T16:00:00+03:00",
+    end: "2027-09-11T21:00:00+03:00",
+    venue: "Riga Circus",
+    description: "The Riga Whisky & Friends festival returns to the historic Riga Circus for the fourth year running.",
+    series: "rwf",
+    link: FIENTA + "riga-whisky-friends",
   },
   {
     id: "unannounced-2027-10",
@@ -139,9 +231,29 @@ export const calendarEvents: CalendarEvent[] = [
 export const seriesColor: Record<CalendarSeries, string> = {
   rwch: "#e40521",
   pnr: "#fa4100",
+  rwf: "#023047",
   bwda: "#231F20",
+  csgp: "#3A3213",
   rrm: "#cc2128",
   tba: "#d4d4d4",
+}
+
+/** The entry as CMS data (Calendar collection). */
+export function toCalendarDoc(entry: CalendarEvent) {
+  return {
+    name: entry.name,
+    start: new Date(entry.start).toISOString(),
+    start_tz: "Europe/Riga" as const,
+    end: entry.end ? new Date(entry.end).toISOString() : undefined,
+    end_tz: entry.end ? ("Europe/Riga" as const) : undefined,
+    allDay: Boolean(entry.allDay),
+    venue: entry.venue,
+    description: entry.description,
+    series: entry.series,
+    link: entry.link,
+    soldOut: Boolean(entry.soldOut),
+    isToBeAnnounced: Boolean(entry.isToBeAnnounced),
+  }
 }
 
 function endOf(event: CalendarEvent) {

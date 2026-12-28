@@ -23,8 +23,60 @@ test.describe("Smoke", () => {
     await expect(button).toBeFocused()
   })
 
+  test("logo stays visible while scrolling on every page", async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 })
+    for (const path of ["/", "/events", "/contact"]) {
+      await page.goto(path)
+      await page.evaluate(() => window.scrollTo(0, 1500))
+      const logo = page.getByRole("link", { name: "NECom home" })
+      await expect(logo, path).toHaveCount(1)
+      await expect(logo, path).toBeInViewport()
+    }
+  })
+
+  test("logo hides on slow downward scroll on mobile and returns on scroll up", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 })
+    await page.goto("/about", { waitUntil: "networkidle" })
+    const wrapper = page.getByRole("link", { name: "NECom home" }).locator("..")
+    const scrollBySteps = (step: number) =>
+      page.evaluate(async (step) => {
+        for (let i = 0; i < 80; i++) {
+          window.scrollBy(0, step)
+          await new Promise(requestAnimationFrame)
+        }
+      }, step)
+    await scrollBySteps(5)
+    await expect(wrapper).toHaveCSS("opacity", "0")
+    await scrollBySteps(-1)
+    await expect(wrapper).toHaveCSS("opacity", "1")
+  })
+
+  test("the link to the current page scrolls to the top", async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 })
+    await page.goto("/journal", { waitUntil: "networkidle" })
+    await page.evaluate(() => window.scrollTo(0, 1500))
+    await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Journal" }).click()
+    await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0)
+  })
+
+  test("mobile events menu locks the page and closes when switching to desktop width", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 })
+    await page.goto("/about", { waitUntil: "networkidle" })
+    await page.getByRole("button", { name: "Events", exact: true }).click()
+    const dialog = page.locator("dialog")
+    await expect(dialog).toHaveAttribute("open", "")
+    await page.mouse.move(195, 30)
+    await page.mouse.wheel(0, 400)
+    await page.waitForTimeout(200)
+    expect(await page.evaluate(() => window.scrollY)).toBe(0)
+    await page.setViewportSize({ width: 900, height: 700 })
+    await expect(dialog).not.toHaveAttribute("open", "")
+    await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Contact" }).click()
+    await expect(page).toHaveURL(/\/contact$/)
+  })
+
   test("primary pages load", async ({ page }) => {
-    for (const path of ["/about", "/events", "/journal", "/contact", "/events/rimi-riga-marathon"]) {
+    for (const path of ["/about", "/events", "/journal", "/contact", "/events/rimi-riga-marathon", "/events/champagne-sommelier-grand-prix"]) {
       const res = await page.goto(path)
       expect(res?.status(), path).toBe(200)
       await expect(page.locator("h1")).toHaveCount(1)
@@ -69,6 +121,7 @@ test.describe("CMS", () => {
     expect(res?.status()).toBe(200)
     expect(res?.headers()["x-robots-tag"]).toContain("noindex")
     await expect(page.locator('input[name="email"]')).toBeVisible()
+    await expect(page.getByRole("img", { name: "NECom" })).toBeVisible()
     expect(violations).toEqual([])
   })
 

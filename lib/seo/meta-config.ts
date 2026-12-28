@@ -17,6 +17,7 @@ export const baseSEOConfig = {
     "brand activation",
     "Riga Whisky & Friends",
     "Baltic Wine & Drinks Awards",
+    "Champagne Sommelier Grand Prix",
   ],
   author: "NECom - Nords Event Communications",
   creator: "NECom",

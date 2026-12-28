@@ -84,7 +84,7 @@ export default async function EventPage({ params }: EventPageProps) {
             <div className="lg:col-span-2 space-y-8 lg:order-first">
               <div>
                 <h2 className="mb-4 text-2xl font-semibold tracking-tight text-primary-dark md:text-3xl">About the Event</h2>
-                <p className="text-secondary-dark leading-relaxed">{event.longDescription}</p>
+                <p className="whitespace-pre-line text-secondary-dark leading-relaxed">{event.longDescription}</p>
               </div>
               {event.youtubeUrl && <YouTubeEmbed url={event.youtubeUrl} title={`YouTube video for ${event.name}`} />}
               <PartnerCTA />

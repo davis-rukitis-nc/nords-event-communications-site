@@ -7,6 +7,7 @@ import { X, ArrowRight, ChevronDown } from "lucide-react"
 import { usePathname } from "next/navigation"
 import type { Event } from "@/lib/cms/types"
 import SiteLogo from "@/components/ui/site-logo"
+import { scrollToTopIfCurrent } from "@/lib/scroll-to-top"
 
 const navItems = [
   { href: "/about", label: "About" },
@@ -124,6 +125,18 @@ export default function Navigation({ events: navigationEvents }: { events: Event
     if (!mobileOpen && dialog.open) dialog.close()
   }, [mobileOpen])
 
+  // Rotating or resizing across the md breakpoint switches menus: close both, or the hidden
+  // modal dialog would keep the whole page blocked.
+  useEffect(() => {
+    const desktop = window.matchMedia("(min-width: 48rem)")
+    const closeAll = () => {
+      setDesktopOpen(false)
+      setMobileOpen(false)
+    }
+    desktop.addEventListener("change", closeAll)
+    return () => desktop.removeEventListener("change", closeAll)
+  }, [])
+
   const toggleDesktop = () => {
     scrollAtOpen.current = window.scrollY
     setDesktopOpen((open) => !open)
@@ -172,7 +185,12 @@ export default function Navigation({ events: navigationEvents }: { events: Event
                       />
                     </button>
                   ) : (
-                    <Link href={item.href} aria-current={current ? "page" : undefined} className={`${base} ${tone}`}>
+                    <Link
+                      href={item.href}
+                      onClick={(e) => scrollToTopIfCurrent(e, pathname, item.href)}
+                      aria-current={current ? "page" : undefined}
+                      className={`${base} ${tone}`}
+                    >
                       {item.label}
                     </Link>
                   )}
@@ -273,7 +291,12 @@ export default function Navigation({ events: navigationEvents }: { events: Event
                     {item.label}
                   </button>
                 ) : (
-                  <Link href={item.href} aria-current={current ? "page" : undefined} className={cls}>
+                  <Link
+                    href={item.href}
+                    onClick={(e) => scrollToTopIfCurrent(e, pathname, item.href)}
+                    aria-current={current ? "page" : undefined}
+                    className={cls}
+                  >
                     {item.label}
                   </Link>
                 )}
@@ -312,7 +335,7 @@ export default function Navigation({ events: navigationEvents }: { events: Event
               <X className="h-5 w-5" aria-hidden="true" />
             </button>
           </div>
-          <ul className="scrollbar-hide flex-1 space-y-2 overflow-y-auto px-3 pb-3">
+          <ul className="scrollbar-hide flex-1 space-y-2 overflow-y-auto overscroll-contain px-3 pb-3">
             {navigationEvents.map((event, index) => (
               <li key={event.id} style={mobileOpen ? { animation: `fadeSlideIn 0.35s cubic-bezier(0.32,0.72,0,1) ${index * 40}ms both` } : undefined}>
                 <Link

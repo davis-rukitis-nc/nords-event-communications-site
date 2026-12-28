@@ -36,7 +36,7 @@ export const CalendarEvents: CollectionConfig = {
           name: "end",
           type: "date",
           timezone: { defaultTimezone: "Europe/Riga", supportedTimezones: [{ label: "Riga", value: "Europe/Riga" }] },
-          admin: { date: rigaTime, description: "Optional. Without it, the entry stays listed for 3 hours after the start." },
+          admin: { date: rigaTime, description: "Optional. Without it, the entry stays listed for 3 hours after the start (all day for all-day entries)." },
         },
       ],
     },
@@ -61,7 +61,9 @@ export const CalendarEvents: CollectionConfig = {
           options: [
             { label: "Riga Wine & Champagne", value: "rwch" },
             { label: "Pink Noise Riga", value: "pnr" },
+            { label: "Riga Whisky & Friends", value: "rwf" },
             { label: "Baltic Wine & Drinks Awards", value: "bwda" },
+            { label: "Champagne Sommelier Grand Prix", value: "csgp" },
             { label: "Rimi Riga Marathon", value: "rrm" },
             { label: "Other / to be announced", value: "tba" },
           ],

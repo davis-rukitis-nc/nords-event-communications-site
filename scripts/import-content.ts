@@ -21,7 +21,7 @@ import { convertMarkdownToLexical, editorConfigFactory } from "@payloadcms/richt
 
 import { displayEvents } from "../lib/data/legacy/events-data"
 import { partnerLogos } from "../lib/data/legacy/partners-data"
-import { calendarEvents } from "../lib/data/legacy/calendar"
+import { calendarEvents, toCalendarDoc } from "../lib/data/legacy/calendar"
 import { journalArticles } from "../lib/data/legacy/journal-data"
 import { privacyDefaults, termsDefaults } from "../lib/cms/page-defaults"
 
@@ -267,20 +267,7 @@ async function main() {
   for (const c of calendarEvents) {
     await payload.create({
       collection: "calendar-events",
-      data: {
-        name: c.name,
-        start: new Date(c.start).toISOString(),
-        start_tz: "Europe/Riga",
-        end: c.end ? new Date(c.end).toISOString() : undefined,
-        end_tz: c.end ? "Europe/Riga" : undefined,
-        allDay: Boolean(c.allDay),
-        venue: c.venue,
-        description: c.description,
-        series: c.series,
-        link: c.link,
-        soldOut: Boolean(c.soldOut),
-        isToBeAnnounced: Boolean(c.isToBeAnnounced),
-      },
+      data: toCalendarDoc(c),
       overrideAccess: true,
       context: ctx,
     })
