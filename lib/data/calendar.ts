@@ -2,7 +2,7 @@
 // The entries themselves are edited in the CMS (Calendar collection) and loaded via lib/cms.
 // Past entries drop off automatically once their end time has passed; pages revalidate hourly.
 
-export type CalendarSeries = "rwch" | "pnr" | "bwda" | "csgp" | "rrm" | "tba"
+export type CalendarSeries = "rwch" | "pnr" | "rwf" | "bwda" | "csgp" | "rrm" | "tba"
 
 export interface CalendarEvent {
   id: string
@@ -25,14 +25,17 @@ export const TIME_ZONE = "Europe/Riga"
 export const seriesColor: Record<CalendarSeries, string> = {
   rwch: "#e40521",
   pnr: "#fa4100",
+  rwf: "#023047",
   bwda: "#231F20",
   csgp: "#3A3213",
   rrm: "#cc2128",
   tba: "#d4d4d4",
 }
 
+// Without an end time, an entry stays listed for 3 hours, or for the whole day if it is all-day.
 function endOf(event: CalendarEvent) {
-  return new Date(event.end ?? event.start).getTime() + (event.end ? 0 : 3 * 60 * 60 * 1000)
+  if (event.end) return new Date(event.end).getTime()
+  return new Date(event.start).getTime() + (event.allDay ? 24 : 3) * 60 * 60 * 1000
 }
 
 /** Upcoming (not yet finished) events, soonest first. */

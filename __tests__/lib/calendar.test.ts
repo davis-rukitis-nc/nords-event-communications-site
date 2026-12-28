@@ -35,9 +35,30 @@ describe("calendar data", () => {
     expect(ids).toContain("miles-davis-latvian-all-stars-2026")
   })
 
+  it("keeps an all-day entry without an end listed for the whole day", () => {
+    const ids = (iso: string) => getUpcomingCalendarEvents(calendarEvents, at(iso)).map((e) => e.id)
+    expect(ids("2027-03-20T22:00:00+02:00")).toContain("unannounced-2027-03")
+    expect(ids("2027-03-21T00:01:00+02:00")).not.toContain("unannounced-2027-03")
+  })
+
+  it("lists no event twice", () => {
+    const slots = calendarEvents.map((e) => `${e.series} ${Date.parse(e.start)}`)
+    expect(new Set(slots).size).toBe(slots.length)
+    const names = calendarEvents.filter((e) => !e.isToBeAnnounced).map((e) => e.name.toLowerCase())
+    expect(new Set(names).size).toBe(names.length)
+  })
+
+  it("gives nothing away about unannounced entries", () => {
+    for (const e of calendarEvents.filter((e) => e.isToBeAnnounced)) {
+      expect(e).toMatchObject({ name: "Unannounced project", series: "tba" })
+      expect(e.venue ?? e.description ?? e.link).toBeUndefined()
+    }
+  })
+
   it("never picks a TBA entry as the next event", () => {
     const next = getNextCalendarEvent(calendarEvents, at("2027-06-01T00:00:00+03:00"))
-    expect(next).toBeNull()
+    expect(next?.id).toBe("riga-whisky-friends-2027")
+    expect(getNextCalendarEvent(calendarEvents, at("2027-09-12T00:00:00+03:00"))).toBeNull()
   })
 
   it("counts whole days in Riga time", () => {

@@ -2,7 +2,7 @@ import fs from "node:fs"
 import path from "node:path"
 import { sql, type MigrateDownArgs, type MigrateUpArgs } from "@payloadcms/db-postgres"
 import { generateKeyBetween } from "payload/shared"
-import { calendarEvents } from "../../lib/data/legacy/calendar"
+import { calendarEvents, toCalendarDoc } from "../../lib/data/legacy/calendar"
 import { displayEvents } from "../../lib/data/legacy/events-data"
 
 const SLUG = "champagne-sommelier-grand-prix"
@@ -66,24 +66,7 @@ export async function up({ db, payload, req }: MigrateUpArgs): Promise<void> {
 
   const entry = calendarEvents.find((e) => e.series === "csgp")
   if (entry && !(await exists(sql`SELECT 1 FROM "calendar_events" WHERE "link" ILIKE ${SITE} LIMIT 1`))) {
-    await payload.create({
-      collection: "calendar-events",
-      data: {
-        name: entry.name,
-        start: new Date(entry.start).toISOString(),
-        start_tz: "Europe/Riga",
-        end: entry.end ? new Date(entry.end).toISOString() : undefined,
-        end_tz: entry.end ? "Europe/Riga" : undefined,
-        allDay: Boolean(entry.allDay),
-        soldOut: Boolean(entry.soldOut),
-        isToBeAnnounced: Boolean(entry.isToBeAnnounced),
-        venue: entry.venue,
-        description: entry.description,
-        series: entry.series,
-        link: entry.link,
-      },
-      ...shared,
-    })
+    await payload.create({ collection: "calendar-events", data: toCalendarDoc(entry), ...shared })
     payload.logger.info(`Calendar entry added: ${entry.name}`)
   }
 }

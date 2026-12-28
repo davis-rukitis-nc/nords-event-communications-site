@@ -43,6 +43,11 @@
     text-rendering: optimizeLegibility;
   }
 
+  /* The page stays put behind the mobile events menu. */
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
   body {
     background: var(--bg);
     color: var(--fg);
