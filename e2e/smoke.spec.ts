@@ -24,7 +24,7 @@ test.describe("Smoke", () => {
   })
 
   test("primary pages load", async ({ page }) => {
-    for (const path of ["/about", "/events", "/journal", "/contact", "/events/rimi-riga-marathon"]) {
+    for (const path of ["/about", "/events", "/journal", "/contact", "/events/rimi-riga-marathon", "/events/champagne-sommelier-grand-prix"]) {
       const res = await page.goto(path)
       expect(res?.status(), path).toBe(200)
       await expect(page.locator("h1")).toHaveCount(1)
@@ -69,6 +69,7 @@ test.describe("CMS", () => {
     expect(res?.status()).toBe(200)
     expect(res?.headers()["x-robots-tag"]).toContain("noindex")
     await expect(page.locator('input[name="email"]')).toBeVisible()
+    await expect(page.getByRole("img", { name: "NECom" })).toBeVisible()
     expect(violations).toEqual([])
   })
 

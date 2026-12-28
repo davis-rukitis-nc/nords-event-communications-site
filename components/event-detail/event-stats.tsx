@@ -2,7 +2,7 @@ import type { Event } from "@/lib/cms/types"
 
 export default function EventStats({ event }: { event: Event }) {
   const stats = [
-    event.yearStarted && { label: "First Held In", value: event.yearStarted },
+    event.yearStarted && { label: "First Edition", value: event.yearStarted },
     event.annualParticipants && { label: "Annual Participants", value: event.annualParticipants },
   ].filter(Boolean) as { label: string; value: string | number }[]
 

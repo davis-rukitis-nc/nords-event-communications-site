@@ -1,5 +1,5 @@
 import type { JournalArticle } from "@/lib/cms/types"
-import type { CalendarEvent } from "@/lib/data/calendar"
+import { type CalendarEvent, dayKey } from "@/lib/data/calendar"
 
 const SITE = "https://www.necom.lv"
 
@@ -47,13 +47,15 @@ export const websiteStructuredData = {
 
 // Dated event (from lib/data/calendar.ts). TBA entries are skipped by callers.
 export function generateCalendarEventStructuredData(event: CalendarEvent) {
+  // All-day entries are midnight in Riga, which is the previous day in the stored UTC time: send plain dates.
+  const date = (iso: string) => (event.allDay ? dayKey(new Date(iso)) : iso)
   return {
     "@context": "https://schema.org",
     "@type": "Event",
     name: event.name,
     ...(event.description && { description: event.description }),
-    startDate: event.start,
-    ...(event.end && { endDate: event.end }),
+    startDate: date(event.start),
+    ...(event.end && { endDate: date(event.end) }),
     eventStatus: "https://schema.org/EventScheduled",
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     ...(event.link && { url: event.link }),

@@ -40,7 +40,7 @@ export const Events: CollectionConfig = {
       ],
     },
     { name: "description", type: "textarea", required: true, admin: { description: "One-line summary for cards and menus." } },
-    { name: "longDescription", type: "textarea", label: "About the event" },
+    { name: "longDescription", type: "textarea", label: "About the event", admin: { description: "Separate paragraphs with an empty line." } },
     {
       type: "row",
       fields: [

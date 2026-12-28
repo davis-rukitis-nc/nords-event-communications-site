@@ -35,7 +35,20 @@ export default buildConfig({
   admin: {
     user: Users.slug,
     importMap: { baseDir: path.resolve(dirname) },
-    meta: { titleSuffix: " · NECom CMS" },
+    meta: {
+      titleSuffix: "· NECom CMS",
+      // Same icon as the public site.
+      icons: [{ rel: "icon", type: "image/png", url: "/icon.png" }],
+      // The admin is private; no link previews with Payload's own artwork.
+      defaultOGImageType: "off",
+      openGraph: { siteName: "NECom CMS", title: "NECom CMS", description: "Content management for necom.lv" },
+    },
+    components: {
+      graphics: {
+        Logo: "/cms/components/Brand#NecomLogo",
+        Icon: "/cms/components/Brand#NecomSymbol",
+      },
+    },
     // Built-in avatar instead of Gravatar, so no email hashes are sent to a third party.
     avatar: "default",
     dateFormat: "d MMM yyyy, HH:mm",

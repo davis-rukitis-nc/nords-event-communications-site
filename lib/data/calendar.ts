@@ -2,7 +2,7 @@
 // The entries themselves are edited in the CMS (Calendar collection) and loaded via lib/cms.
 // Past entries drop off automatically once their end time has passed; pages revalidate hourly.
 
-export type CalendarSeries = "rwch" | "pnr" | "bwda" | "rrm" | "tba"
+export type CalendarSeries = "rwch" | "pnr" | "bwda" | "csgp" | "rrm" | "tba"
 
 export interface CalendarEvent {
   id: string
@@ -26,6 +26,7 @@ export const seriesColor: Record<CalendarSeries, string> = {
   rwch: "#e40521",
   pnr: "#fa4100",
   bwda: "#231F20",
+  csgp: "#3A3213",
   rrm: "#cc2128",
   tba: "#d4d4d4",
 }
@@ -51,7 +52,8 @@ export function getNextInSeries(calendarEvents: CalendarEvent[], series: Calenda
   return getUpcomingCalendarEvents(calendarEvents, now).find((e) => e.series === series && !e.isToBeAnnounced) ?? null
 }
 
-const dayKey = (d: Date) =>
+/** YYYY-MM-DD in Riga time. */
+export const dayKey = (d: Date) =>
   new Intl.DateTimeFormat("en-CA", { timeZone: TIME_ZONE, year: "numeric", month: "2-digit", day: "2-digit" }).format(d)
 
 /** Whole calendar days (Riga time) from `now` until `iso`. */
@@ -85,6 +87,12 @@ export function formatEventDate(event: CalendarEvent): string {
 
 export function formatFullDate(iso: string): string {
   return fullDate.format(new Date(iso))
+}
+
+/** Date with year for the countdown: "3 Apr 2027", or "1–3 Apr 2027" for multi-day entries. */
+export function formatEventDateWithYear(event: CalendarEvent): string {
+  if (!event.allDay) return formatFullDate(event.start)
+  return `${formatEventDate(event)} ${dayKey(new Date(event.end ?? event.start)).slice(0, 4)}`
 }
 
 /** "2026 Calendar" or "2026–27 Calendar", from the events shown. */

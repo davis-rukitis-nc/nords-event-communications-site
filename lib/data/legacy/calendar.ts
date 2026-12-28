@@ -2,7 +2,7 @@
 // Past entries drop off automatically once their end time has passed; pages revalidate hourly.
 // Times are local Riga time, written with their UTC offset (EET +02:00 / EEST +03:00).
 
-export type CalendarSeries = "rwch" | "pnr" | "bwda" | "rrm" | "tba"
+export type CalendarSeries = "rwch" | "pnr" | "bwda" | "csgp" | "rrm" | "tba"
 
 export interface CalendarEvent {
   id: string
@@ -105,6 +105,18 @@ export const calendarEvents: CalendarEvent[] = [
     soldOut: true,
   },
   {
+    id: "champagne-sommelier-grand-prix-2027",
+    name: "Champagne Sommelier Grand Prix",
+    start: "2027-04-01T00:00:00+03:00",
+    end: "2027-04-03T23:59:00+03:00",
+    allDay: true,
+    venue: "Hanzas Perons & other venues",
+    description:
+      "The inaugural Champagne Sommelier Grand Prix crowns the World’s Best Champagne Sommelier, with 20 elite professional sommeliers and 100 champagne enthusiasts competing during the Riga Wine & Champagne festival's Bubble Parade.",
+    series: "csgp",
+    link: "https://www.bestchampagnesommelier.com/",
+  },
+  {
     id: "bubble-parade-2027",
     name: "Burbuļu parāde (Bubble Parade)",
     start: "2027-04-03T17:00:00+03:00",
@@ -140,6 +152,7 @@ export const seriesColor: Record<CalendarSeries, string> = {
   rwch: "#e40521",
   pnr: "#fa4100",
   bwda: "#231F20",
+  csgp: "#3A3213",
   rrm: "#cc2128",
   tba: "#d4d4d4",
 }

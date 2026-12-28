@@ -1,4 +1,4 @@
-import { type CalendarEvent, formatFullDate, seriesColor } from "@/lib/data/calendar"
+import { type CalendarEvent, formatEventDateWithYear, seriesColor } from "@/lib/data/calendar"
 
 // Server component: values are computed at render (pages revalidate hourly).
 export default function EventCountdown({ event, daysLeft }: { event: CalendarEvent | null; daysLeft: number }) {
@@ -9,7 +9,7 @@ export default function EventCountdown({ event, daysLeft }: { event: CalendarEve
       <div>
         <p className="mb-1 text-xs font-medium uppercase tracking-wider text-white">Next up</p>
         <h3 className="text-lg font-bold leading-tight text-white md:text-xl">{event.name}</h3>
-        <p className="mt-1 text-xs text-white">{formatFullDate(event.start)}</p>
+        <p className="mt-1 text-xs text-white">{formatEventDateWithYear(event)}</p>
       </div>
 
       <div className="mt-4 flex items-end justify-between gap-4">

@@ -62,6 +62,7 @@ export const CalendarEvents: CollectionConfig = {
             { label: "Riga Wine & Champagne", value: "rwch" },
             { label: "Pink Noise Riga", value: "pnr" },
             { label: "Baltic Wine & Drinks Awards", value: "bwda" },
+            { label: "Champagne Sommelier Grand Prix", value: "csgp" },
             { label: "Rimi Riga Marathon", value: "rrm" },
             { label: "Other / to be announced", value: "tba" },
           ],

@@ -2,9 +2,10 @@ import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 import { getEvents } from "@/lib/cms"
+import { pickOtherEvents } from "@/lib/data/other-events"
 
 export default async function OtherEvents({ currentEventId }: { currentEventId: string }) {
-  const otherEvents = (await getEvents()).filter((event) => event.id !== currentEventId).slice(0, 4)
+  const otherEvents = pickOtherEvents(await getEvents(), currentEventId)
   if (otherEvents.length === 0) return null
 
   return (
@@ -38,8 +39,8 @@ export default async function OtherEvents({ currentEventId }: { currentEventId: 
                   {event.type}
                 </span>
                 {event.logo && (
-                  <div className="absolute right-4 top-3.5 h-6 w-14">
-                    <Image src={event.logo} alt="" fill className="object-contain object-right brightness-0 invert" sizes="56px" />
+                  <div className="absolute right-4 top-4 h-10 w-14">
+                    <Image src={event.logo} alt="" fill className="object-contain object-right-top brightness-0 invert" sizes="56px" />
                   </div>
                 )}
                 <h3 className="absolute inset-x-4 bottom-4 line-clamp-2 text-base font-semibold text-white">{event.name}</h3>

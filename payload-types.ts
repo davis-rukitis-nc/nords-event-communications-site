@@ -220,7 +220,7 @@ export interface CalendarEvent {
   /**
    * Sets the colour dot.
    */
-  series: 'rwch' | 'pnr' | 'bwda' | 'rrm' | 'tba';
+  series: 'rwch' | 'pnr' | 'bwda' | 'csgp' | 'rrm' | 'tba';
   /**
    * Where “↗” and “Learn more” go.
    */
@@ -256,6 +256,9 @@ export interface Event {
    * One-line summary for cards and menus.
    */
   description: string;
+  /**
+   * Separate paragraphs with an empty line.
+   */
   longDescription?: string | null;
   image: number | Media;
   /**
