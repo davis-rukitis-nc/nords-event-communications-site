@@ -1,0 +1,888 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rimi Riga Marathon//Elektrum training plans 2027//LV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Elektrum treniņu plāns: 10 km\, augsta slodze
+X-WR-CALNAME:Elektrum treniņu plāns: 10 km\, augsta slodze
+X-WR-TIMEZONE:Europe/Riga
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w1d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 1. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w1d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:4km VS
+DESCRIPTION:10 km\, augsta slodze. 1. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w1d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 1. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w1d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:2km VS + 2x (500m 10T / 500m VS) + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 1. nedēļa no 12\nVS: viegls skrējien
+ s\n10T: 10 km sacensību temps\nT: tempa skrējiens\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w1d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 1. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w1d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:3km VS + 1km T + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 1. nedēļa no 12\nVS: viegls skrējien
+ s\nT: tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/elektrum-energi
+ skie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w1d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:6km VS
+DESCRIPTION:10 km\, augsta slodze. 1. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w2d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 2. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w2d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:4km VS
+DESCRIPTION:10 km\, augsta slodze. 2. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w2d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:4\,5km VS
+DESCRIPTION:10 km\, augsta slodze. 2. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w2d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:2km VS + 2x. (1km T / 500m VS) + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 2. nedēļa no 12\nVS: viegls skrējien
+ s\nT: tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/elektrum-energi
+ skie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w2d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 2. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w2d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:2km VS + 2km T + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 2. nedēļa no 12\nVS: viegls skrējien
+ s\nT: tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/elektrum-energi
+ skie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w2d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:6km VS
+DESCRIPTION:10 km\, augsta slodze. 2. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w3d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 3. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w3d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:10min VS + 8x (100m! + 100m W + 100m VS) + 10min VS
+DESCRIPTION:10 km\, augsta slodze. 3. nedēļa no 12\nVS: viegls skrējien
+ s\nW: iešana\n!: paātrinājums\n\nhttps://rimirigamarathon.com/lv/elekt
+ rum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w3d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:5km VS
+DESCRIPTION:10 km\, augsta slodze. 3. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w3d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:2km VS + 3x (500m 10T / 500m VS) + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 3. nedēļa no 12\nVS: viegls skrējien
+ s\n10T: 10 km sacensību temps\nT: tempa skrējiens\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w3d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 3. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w3d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:2km VS + 2\,5km T + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 3. nedēļa no 12\nVS: viegls skrējien
+ s\nT: tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/elektrum-energi
+ skie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w3d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:7km VS
+DESCRIPTION:10 km\, augsta slodze. 3. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w4d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 4. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w4d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:5km VS
+DESCRIPTION:10 km\, augsta slodze. 4. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w4d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:5km VS
+DESCRIPTION:10 km\, augsta slodze. 4. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w4d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 4. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w4d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 4. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w4d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:4km VS
+DESCRIPTION:10 km\, augsta slodze. 4. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w4d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:6km VS
+DESCRIPTION:10 km\, augsta slodze. 4. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w5d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 5. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w5d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:2km VS + 10x (50m K! + 50m W + 100m VS) + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 5. nedēļa no 12\nVS: viegls skrējien
+ s\nW: iešana\nK!: paātrinājumi pret kāpumu\n\nhttps://rimirigamaratho
+ n.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w5d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:5\,5km VS
+DESCRIPTION:10 km\, augsta slodze. 5. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w5d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:2km VS + 4x (500m 10T / 500m VS) + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 5. nedēļa no 12\nVS: viegls skrējien
+ s\n10T: 10 km sacensību temps\nT: tempa skrējiens\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w5d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 5. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w5d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:2km VS + 2km T + 1km VS + 1km TP + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 5. nedēļa no 12\nVS: viegls skrējien
+ s\nT: tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/elektrum-energi
+ skie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w5d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:7km VS
+DESCRIPTION:10 km\, augsta slodze. 5. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w6d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 6. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w6d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:10min VS + 10x (150m! + 50m W + 150m VS) + 10min VS
+DESCRIPTION:10 km\, augsta slodze. 6. nedēļa no 12\nVS: viegls skrējien
+ s\nW: iešana\n!: paātrinājums\n\nhttps://rimirigamarathon.com/lv/elekt
+ rum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w6d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:6km VS
+DESCRIPTION:10 km\, augsta slodze. 6. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w6d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:2km VS + 2x (500m 10T / 500m VS) + 2x (500m 5T / 300m VS) + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 6. nedēļa no 12\nVS: viegls skrējien
+ s\n5T: 5 km sacensību temps\n10T: 10 km sacensību temps\nT: tempa skrē
+ jiens\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plan
+ i/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w6d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 6. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w6d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:2km VS + 2km 10T + 500m VS + 1km 5T + 1\,5km VS
+DESCRIPTION:10 km\, augsta slodze. 6. nedēļa no 12\nVS: viegls skrējien
+ s\n5T: 5 km sacensību temps\n10T: 10 km sacensību temps\nT: tempa skrē
+ jiens\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plan
+ i/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w6d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:7\,5km VS
+DESCRIPTION:10 km\, augsta slodze. 6. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w7d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 7. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w7d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:15min VS + 8x (30m K! + 30m W + 50m VS) + 8x (150m! + 100m W + 100
+ m VS) + 10min VS
+DESCRIPTION:10 km\, augsta slodze. 7. nedēļa no 12\nVS: viegls skrējien
+ s\nW: iešana\nK!: paātrinājumi pret kāpumu\n!: paātrinājums\n\nhttp
+ s://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w7d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:6\,5km VS
+DESCRIPTION:10 km\, augsta slodze. 7. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w7d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:2km VS + 4x (500m 5T / 300m VS) + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 7. nedēļa no 12\nVS: viegls skrējien
+ s\n5T: 5 km sacensību temps\nT: tempa skrējiens\n\nhttps://rimirigamara
+ thon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w7d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 7. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w7d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:3km VS + 4km T + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 7. nedēļa no 12\nVS: viegls skrējien
+ s\nT: tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/elektrum-energi
+ skie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w7d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:8km VS
+DESCRIPTION:10 km\, augsta slodze. 7. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w8d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 8. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w8d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:4km VS
+DESCRIPTION:10 km\, augsta slodze. 8. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w8d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:5km VS
+DESCRIPTION:10 km\, augsta slodze. 8. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w8d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:1h aktīva pastaiga
+DESCRIPTION:10 km\, augsta slodze. 8. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w8d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 8. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w8d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:4km VS
+DESCRIPTION:10 km\, augsta slodze. 8. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w8d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:5km VS
+DESCRIPTION:10 km\, augsta slodze. 8. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w9d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 9. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w9d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:15min VS + 4x (50m! + 100m VS) + 4x200m! + 100m W + 100m VS + 4x30
+ 0m! 100m W + 100m VS + 10min VS
+DESCRIPTION:10 km\, augsta slodze. 9. nedēļa no 12\nVS: viegls skrējien
+ s\nW: iešana\n!: paātrinājums\n\nhttps://rimirigamarathon.com/lv/elekt
+ rum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w9d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:6\,5km VS
+DESCRIPTION:10 km\, augsta slodze. 9. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w9d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:2km VS + 4x (800m 5T / 400m VS) + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 9. nedēļa no 12\nVS: viegls skrējien
+ s\n5T: 5 km sacensību temps\nT: tempa skrējiens\n\nhttps://rimirigamara
+ thon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w9d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 9. nedēļa no 12\n\nhttps://rimirigama
+ rathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w9d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:2km VS + 3km 10 T + 500m VS + 1km 5T + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 9. nedēļa no 12\nVS: viegls skrējien
+ s\n5T: 5 km sacensību temps\nT: tempa skrējiens\n\nhttps://rimirigamara
+ thon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w9d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:8km VS
+DESCRIPTION:10 km\, augsta slodze. 9. nedēļa no 12\nVS: viegls skrējien
+ s\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w10d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 10. nedēļa no 12\n\nhttps://rimirigam
+ arathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w10d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:15min VS + 3x (50m! + 100m VS) + 10x (200m! + 100m W + 100m VS) + 
+ 10min VS
+DESCRIPTION:10 km\, augsta slodze. 10. nedēļa no 12\nVS: viegls skrējie
+ ns\nW: iešana\n!: paātrinājums\n\nhttps://rimirigamarathon.com/lv/elek
+ trum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w10d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:7km VS
+DESCRIPTION:10 km\, augsta slodze. 10. nedēļa no 12\nVS: viegls skrējie
+ ns\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w10d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:2km VS + 3x (1km 5T / 400m VS) + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 10. nedēļa no 12\nVS: viegls skrējie
+ ns\n5T: 5 km sacensību temps\nT: tempa skrējiens\n\nhttps://rimirigamar
+ athon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w10d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 10. nedēļa no 12\n\nhttps://rimirigam
+ arathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w10d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:2km VS + 3km 10 T + 200m W + 300m VS + 2 km 5T + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 10. nedēļa no 12\nVS: viegls skrējie
+ ns\nW: iešana\n5T: 5 km sacensību temps\nT: tempa skrējiens\n\nhttps:/
+ /rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w10d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:8\,5km VS
+DESCRIPTION:10 km\, augsta slodze. 10. nedēļa no 12\nVS: viegls skrējie
+ ns\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w11d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 11. nedēļa no 12\n\nhttps://rimirigam
+ arathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w11d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:15min VS + 3x (50m! + 100m VS) + 8x (300m! + 100m W + 100m VS) + 1
+ 0min VS
+DESCRIPTION:10 km\, augsta slodze. 11. nedēļa no 12\nVS: viegls skrējie
+ ns\nW: iešana\n!: paātrinājums\n\nhttps://rimirigamarathon.com/lv/elek
+ trum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w11d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:6km VS
+DESCRIPTION:10 km\, augsta slodze. 11. nedēļa no 12\nVS: viegls skrējie
+ ns\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w11d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:2km VS + 2km 10T / 200m W + 300m VS + 2x (1km 5T / 200m W + 300m V
+ S) + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 11. nedēļa no 12\nVS: viegls skrējie
+ ns\nW: iešana\n5T: 5 km sacensību temps\n10T: 10 km sacensību temps\nT
+ : tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie
+ -treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w11d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 11. nedēļa no 12\n\nhttps://rimirigam
+ arathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w11d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:STADIONA TRENIŅŠ + 2km VS + 3x (400m T + 400m 10T + 400m 5T + 10
+ 0! + 200m W + 200m VS) + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 11. nedēļa no 12\nVS: viegls skrējie
+ ns\nW: iešana\n5T: 5 km sacensību temps\n10T: 10 km sacensību temps\n!
+ : paātrinājums\nT: tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/
+ elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w11d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:6km VS
+DESCRIPTION:10 km\, augsta slodze. 11. nedēļa no 12\nVS: viegls skrējie
+ ns\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w12d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 12. nedēļa no 12\n\nhttps://rimirigam
+ arathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w12d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:2km VS + 2x (1\,5km 10T / 200m W + 300m VS) + 2km VS
+DESCRIPTION:10 km\, augsta slodze. 12. nedēļa no 12\nVS: viegls skrējie
+ ns\nW: iešana\n10T: 10 km sacensību temps\nT: tempa skrējiens\n\nhttps
+ ://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w12d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 12. nedēļa no 12\n\nhttps://rimirigam
+ arathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w12d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:4km VS
+DESCRIPTION:10 km\, augsta slodze. 12. nedēļa no 12\nVS: viegls skrējie
+ ns\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w12d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Atpūta
+DESCRIPTION:10 km\, augsta slodze. 12. nedēļa no 12\n\nhttps://rimirigam
+ arathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w12d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:2km VS + 3x(300m! / 300m VS) + 1km VS
+DESCRIPTION:10 km\, augsta slodze. 12. nedēļa no 12\nVS: viegls skrējie
+ ns\n!: paātrinājums\n\nhttps://rimirigamarathon.com/lv/elektrum-energis
+ kie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-advanced-lv-w12d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Sacensību diena: Rimi Rīgas maratons
+DESCRIPTION:10 km\, augsta slodze. 12. nedēļa no 12\n\nhttps://rimirigam
+ arathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

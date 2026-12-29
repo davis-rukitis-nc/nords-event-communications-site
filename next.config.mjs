@@ -30,6 +30,12 @@ const csp = [
   "upgrade-insecure-requests",
 ].join("; ")
 
+// The training plan finder is shown in an iframe on the Rimi Riga Marathon website, and nowhere else.
+const rrmEmbedCsp = csp.replace(
+  "frame-ancestors 'none'",
+  "frame-ancestors https://rimirigamarathon.com https://www.rimirigamarathon.com",
+)
+
 // Payload's admin panel (/admin) needs a looser policy: its code editor (Monaco) loads from
 // cdn.jsdelivr.net and it previews uploads from Blob. It is only reachable after login.
 const adminCsp = [
@@ -78,18 +84,22 @@ const nextConfig = {
   // search engines. Pink Noise Riga guest guide: public/pnr-riga-guide/.
   // Baltic Wine & Drinks Awards producer menus: public/bwda/menu/<name>.html → /bwda/menu/<name>.
   // Riga Wine & Champagne autumn 2026 booklet (flipbook): public/rwch-rudens-2026/.
+  // Rimi Riga Marathon training plans: public/rrm-training/. The one static page search engines may index,
+  // except its embed, which is only a fragment for an iframe.
   async rewrites() {
     return [
       { source: "/pnr-riga-guide", destination: "/pnr-riga-guide/index.html" },
       { source: "/bwda/menu/:name", destination: "/bwda/menu/:name.html" },
       { source: "/rwch-rudens-2026", destination: "/rwch-rudens-2026/index.html" },
+      { source: "/rrm-training", destination: "/rrm-training/index.html" },
+      { source: "/rrm-training/embed", destination: "/rrm-training/embed/index.html" },
     ]
   },
   async headers() {
     return [
-      // Everything except the CMS admin gets the strict site policy.
+      // Everything except the CMS admin and the training plan embed gets the strict site policy.
       {
-        source: "/:path((?!admin(?:/|$)).*)",
+        source: "/:path((?!admin(?:/|$)|rrm-training/embed$).*)",
         headers: [...baseHeaders, { key: "Content-Security-Policy", value: csp }, { key: "X-Frame-Options", value: "DENY" }],
       },
       // The admin frames its own live preview, so it may be framed by itself only.
@@ -100,6 +110,19 @@ const nextConfig = {
       {
         source: "/admin",
         headers: [...baseHeaders, { key: "Content-Security-Policy", value: adminCsp }, { key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      // Exactly this address may be framed by the marathon website; everything around it keeps the rule above.
+      {
+        source: "/rrm-training/embed",
+        headers: [...baseHeaders, { key: "Content-Security-Policy", value: rrmEmbedCsp }, { key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      // Calendar apps fetch these again and again; an hour keeps corrections quick.
+      {
+        source: "/rrm-training/calendars/:file*",
+        headers: [
+          { key: "Content-Type", value: "text/calendar; charset=utf-8" },
+          { key: "Cache-Control", value: "public, max-age=3600" },
+        ],
       },
       {
         source: "/pnr-riga-guide/:path*",

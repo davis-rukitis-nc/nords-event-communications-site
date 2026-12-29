@@ -1,0 +1,323 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rimi Riga Marathon//Elektrum training plans 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Elektrum training plan: 10 km\, easy
+X-WR-CALNAME:Elektrum training plan: 10 km\, easy
+X-WR-TIMEZONE:Europe/Riga
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2027-10-easy-en-w1d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:6x: 2min W + 5min EASY. End with 2min W
+DESCRIPTION:10 km\, easy. Week 1 of 8\nEASY: easy run\nW: walk\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w1d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:6x: 1min W + 6min EASY. End with 2min W
+DESCRIPTION:10 km\, easy. Week 1 of 8\nEASY: easy run\nW: walk\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w1d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:4x: 2min W + 8min EASY. End with 3min W
+DESCRIPTION:10 km\, easy. Week 1 of 8\nEASY: easy run\nW: walk\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w1d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:40min active walk
+DESCRIPTION:10 km\, easy. Week 1 of 8\n\nhttps://rimirigamarathon.com/en/e
+ lektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w2d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:7x: 1min W + 5min EASY. End with 2min W
+DESCRIPTION:10 km\, easy. Week 2 of 8\nEASY: easy run\nW: walk\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w2d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:6x: 2min W + 4min EASY + 1min 10T. End with 2min W
+DESCRIPTION:10 km\, easy. Week 2 of 8\nEASY: easy run\nW: walk\n10T: 10 km
+  race pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-ener
+ getic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w2d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:4x: 2min W + 12min EASY. End with 3min W
+DESCRIPTION:10 km\, easy. Week 2 of 8\nEASY: easy run\nW: walk\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w2d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:50min active walk
+DESCRIPTION:10 km\, easy. Week 2 of 8\n\nhttps://rimirigamarathon.com/en/e
+ lektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w3d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:4x: 1min W + 8min EASY. End with 2min W
+DESCRIPTION:10 km\, easy. Week 3 of 8\nEASY: easy run\nW: walk\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w3d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:7x: 1min W + 3min EASY + 2min 10T. End with 5min W
+DESCRIPTION:10 km\, easy. Week 3 of 8\nEASY: easy run\nW: walk\n10T: 10 km
+  race pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-ener
+ getic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w3d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:4x: 1min W + 15min EASY. End with 3min W
+DESCRIPTION:10 km\, easy. Week 3 of 8\nEASY: easy run\nW: walk\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w3d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:60min active walk
+DESCRIPTION:10 km\, easy. Week 3 of 8\n\nhttps://rimirigamarathon.com/en/e
+ lektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w4d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:3min W + 4km EASY + 3min W
+DESCRIPTION:10 km\, easy. Week 4 of 8\nEASY: easy run\nW: walk\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w4d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:3min W + 3x (800m 10T + 200m W + 200m EASY) + 500m EASY + 3min W
+DESCRIPTION:10 km\, easy. Week 4 of 8\nEASY: easy run\nW: walk\n10T: 10 km
+  race pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-ener
+ getic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w4d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:3min W + 6km EASY + 3min W
+DESCRIPTION:10 km\, easy. Week 4 of 8\nEASY: easy run\nW: walk\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w5d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:2x: 1min W + 2km EASY
+DESCRIPTION:10 km\, easy. Week 5 of 8\nEASY: easy run\nW: walk\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w5d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:3min W + 2km EASY + 3x (500m 5T + 200m W + 300m EASY) + 1km EASY +
+  3min W
+DESCRIPTION:10 km\, easy. Week 5 of 8\nEASY: easy run\nW: walk\n5T: 5 km r
+ ace pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-energe
+ tic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w5d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:3min W + 3km EASY + 2km 10T + 1km EASY + 3min W
+DESCRIPTION:10 km\, easy. Week 5 of 8\nEASY: easy run\nW: walk\n10T: 10 km
+  race pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-ener
+ getic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w5d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:60min active walk
+DESCRIPTION:10 km\, easy. Week 5 of 8\n\nhttps://rimirigamarathon.com/en/e
+ lektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w6d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:3min W + 5km + 3min W
+DESCRIPTION:10 km\, easy. Week 6 of 8\nW: walk\n\nhttps://rimirigamarathon
+ .com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w6d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:3min W + 2km EASY + 3x (800m 5T + 200m W + 200m EASY) + 1km EASY +
+  3min W
+DESCRIPTION:10 km\, easy. Week 6 of 8\nEASY: easy run\nW: walk\n5T: 5 km r
+ ace pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-energe
+ tic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w6d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:3min W + 2km EASY + 2km 10T + 1min W + 2km 10T + 1km EASY + 3min W
+DESCRIPTION:10 km\, easy. Week 6 of 8\nEASY: easy run\nW: walk\n10T: 10 km
+  race pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-ener
+ getic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w6d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:70min active walk
+DESCRIPTION:10 km\, easy. Week 6 of 8\n\nhttps://rimirigamarathon.com/en/e
+ lektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w7d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:3min W + 6km + 3min W
+DESCRIPTION:10 km\, easy. Week 7 of 8\nW: walk\n\nhttps://rimirigamarathon
+ .com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w7d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:1min W + 2km EASY + 3x (1km 5T + 200m W + 300m EASY) + 1km EASY + 
+ 1min W
+DESCRIPTION:10 km\, easy. Week 7 of 8\nEASY: easy run\nW: walk\n5T: 5 km r
+ ace pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-energe
+ tic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w7d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:3min W + 3\,5km EASY + 3min W + 4km EASY + 3min W
+DESCRIPTION:10 km\, easy. Week 7 of 8\nEASY: easy run\nW: walk\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w7d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:60min active walk
+DESCRIPTION:10 km\, easy. Week 7 of 8\n\nhttps://rimirigamarathon.com/en/e
+ lektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w8d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:3min W + 2km EASY + 2km 10T + 1km EASY + 3min W
+DESCRIPTION:10 km\, easy. Week 8 of 8\nEASY: easy run\nW: walk\n10T: 10 km
+  race pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-ener
+ getic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w8d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:3min W + 4km EASY + 3min W
+DESCRIPTION:10 km\, easy. Week 8 of 8\nEASY: easy run\nW: walk\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-en-w8d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Race day: Rimi Riga Marathon
+DESCRIPTION:10 km\, easy. Week 8 of 8\n\nhttps://rimirigamarathon.com/en/e
+ lektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

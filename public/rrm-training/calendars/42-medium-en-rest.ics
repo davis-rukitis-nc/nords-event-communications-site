@@ -1,0 +1,1423 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rimi Riga Marathon//Elektrum training plans 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Elektrum training plan: Marathon\, medium
+X-WR-CALNAME:Elektrum training plan: Marathon\, medium
+X-WR-TIMEZONE:Europe/Riga
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2027-42-medium-en-w1d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 1 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w1d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:3 km + 5x (50 m! / 150 m EASY) + 3 km
+DESCRIPTION:Marathon\, medium. Week 1 of 20\nEASY: easy run\n!: accelerati
+ on\n\nhttps://rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w1d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 1 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w1d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:10 km EASY
+DESCRIPTION:Marathon\, medium. Week 1 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w1d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 1 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w1d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:7 km EASY
+DESCRIPTION:Marathon\, medium. Week 1 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w1d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:12 km EASY
+DESCRIPTION:Marathon\, medium. Week 1 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w2d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 2 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w2d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:3 km + 5x (50 m! / 150 m EASY) + 3 km
+DESCRIPTION:Marathon\, medium. Week 2 of 20\nEASY: easy run\n!: accelerati
+ on\n\nhttps://rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w2d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 2 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w2d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:12 km EASY
+DESCRIPTION:Marathon\, medium. Week 2 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w2d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 2 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w2d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:7 km EASY
+DESCRIPTION:Marathon\, medium. Week 2 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w2d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:14 km EASY
+DESCRIPTION:Marathon\, medium. Week 2 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w3d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 3 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w3d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:3 km + 2x (4x 100 m! / 150 m EASY / 1 km EASY) + 1 km
+DESCRIPTION:Marathon\, medium. Week 3 of 20\nEASY: easy run\n!: accelerati
+ on\n\nhttps://rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w3d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 3 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w3d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:14 km EASY
+DESCRIPTION:Marathon\, medium. Week 3 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w3d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 3 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w3d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:7 km EASY
+DESCRIPTION:Marathon\, medium. Week 3 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w3d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:16 km EASY
+DESCRIPTION:Marathon\, medium. Week 3 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w4d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 4 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w4d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:5 km EASY
+DESCRIPTION:Marathon\, medium. Week 4 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w4d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 4 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w4d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:7 km EASY
+DESCRIPTION:Marathon\, medium. Week 4 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w4d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 4 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w4d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:5 km EASY
+DESCRIPTION:Marathon\, medium. Week 4 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w4d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:8 km EASY
+DESCRIPTION:Marathon\, medium. Week 4 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w5d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 5 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w5d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:3 km + 8x (100 m! / 400 m EASY) + 3 km
+DESCRIPTION:Marathon\, medium. Week 5 of 20\nEASY: easy run\n!: accelerati
+ on\n\nhttps://rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w5d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 5 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w5d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:12 km EASY
+DESCRIPTION:Marathon\, medium. Week 5 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w5d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 5 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w5d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:3 km + 2 km MT + 3 km
+DESCRIPTION:Marathon\, medium. Week 5 of 20\nMT: marathon pace\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w5d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:15 km EASY
+DESCRIPTION:Marathon\, medium. Week 5 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w6d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 6 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w6d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:3 km + 10x (100 m! / 400 m EASY) + 3 km
+DESCRIPTION:Marathon\, medium. Week 6 of 20\nEASY: easy run\n!: accelerati
+ on\n\nhttps://rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w6d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 6 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w6d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:13 km EASY
+DESCRIPTION:Marathon\, medium. Week 6 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w6d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 6 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w6d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:3 km + 3 km MT + 3 km
+DESCRIPTION:Marathon\, medium. Week 6 of 20\nMT: marathon pace\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w6d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:17 km EASY
+DESCRIPTION:Marathon\, medium. Week 6 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w7d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 7 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w7d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:3 km + 12x (100 m! / 400 m EASY) + 3 km
+DESCRIPTION:Marathon\, medium. Week 7 of 20\nEASY: easy run\n!: accelerati
+ on\n\nhttps://rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w7d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 7 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w7d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:14 km EASY
+DESCRIPTION:Marathon\, medium. Week 7 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w7d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 7 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w7d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:3 km + 4 km MT + 3 km
+DESCRIPTION:Marathon\, medium. Week 7 of 20\nMT: marathon pace\n\nhttps://
+ rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w7d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:19 km EASY
+DESCRIPTION:Marathon\, medium. Week 7 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w8d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 8 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w8d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:9 km EASY
+DESCRIPTION:Marathon\, medium. Week 8 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w8d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 8 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w8d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:11 km EASY
+DESCRIPTION:Marathon\, medium. Week 8 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w8d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 8 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w8d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:7 km EASY
+DESCRIPTION:Marathon\, medium. Week 8 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w8d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:13 km EASY
+DESCRIPTION:Marathon\, medium. Week 8 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w9d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 9 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w9d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:4 km + 10x (200 m! / 300 m EASY) + 4 km
+DESCRIPTION:Marathon\, medium. Week 9 of 20\nEASY: easy run\n!: accelerati
+ on\n\nhttps://rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w9d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 9 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w9d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:15 km EASY
+DESCRIPTION:Marathon\, medium. Week 9 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w9d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 9 of 20\n\nhttps://rimirigamarathon.co
+ m/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w9d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:3 km + 4x (1 km HT / 1 min EASY) + 3 km
+DESCRIPTION:Marathon\, medium. Week 9 of 20\nEASY: easy run\nHT: half mara
+ thon pace\n\nhttps://rimirigamarathon.com/en/elektrum-energetic-training-
+ plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w9d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:21 km EASY
+DESCRIPTION:Marathon\, medium. Week 9 of 20\nEASY: easy run\n\nhttps://rim
+ irigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w10d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 10 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w10d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:4 km + 12x (200 m! / 300 m EASY) + 4 km
+DESCRIPTION:Marathon\, medium. Week 10 of 20\nEASY: easy run\n!: accelerat
+ ion\n\nhttps://rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w10d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 10 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w10d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:16 km EASY
+DESCRIPTION:Marathon\, medium. Week 10 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w10d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 10 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w10d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:3 km + 5x (1 km HT / 1 min EASY) + 3 km
+DESCRIPTION:Marathon\, medium. Week 10 of 20\nEASY: easy run\nHT: half mar
+ athon pace\n\nhttps://rimirigamarathon.com/en/elektrum-energetic-training
+ -plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w10d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:23 km EASY
+DESCRIPTION:Marathon\, medium. Week 10 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w11d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 11 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w11d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:4 km + 14x (200 m! / 300 m EASY) + 4 km
+DESCRIPTION:Marathon\, medium. Week 11 of 20\nEASY: easy run\n!: accelerat
+ ion\n\nhttps://rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w11d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 11 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w11d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:17 km EASY
+DESCRIPTION:Marathon\, medium. Week 11 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w11d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 11 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w11d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:3 km + 6x (1 km HT / 1 min EASY) + 3 km
+DESCRIPTION:Marathon\, medium. Week 11 of 20\nEASY: easy run\nHT: half mar
+ athon pace\n\nhttps://rimirigamarathon.com/en/elektrum-energetic-training
+ -plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w11d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:25 km EASY
+DESCRIPTION:Marathon\, medium. Week 11 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w12d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 12 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w12d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:8 km EASY
+DESCRIPTION:Marathon\, medium. Week 12 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w12d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 12 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w12d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:12 km EASY
+DESCRIPTION:Marathon\, medium. Week 12 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w12d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 12 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w12d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:10 km EASY
+DESCRIPTION:Marathon\, medium. Week 12 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w12d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:15 km EASY
+DESCRIPTION:Marathon\, medium. Week 12 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w13d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 13 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w13d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:4 km + 8x (500 m 10T / 500 m EASY) + 4 km
+DESCRIPTION:Marathon\, medium. Week 13 of 20\nEASY: easy run\n10T: 10 km r
+ ace pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-energe
+ tic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w13d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 13 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w13d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:18 km EASY
+DESCRIPTION:Marathon\, medium. Week 13 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w13d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 13 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w13d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:3 km + 6 km T (4 km MT + 2 km HT) + 3 km
+DESCRIPTION:Marathon\, medium. Week 13 of 20\nHT: half marathon pace\nMT: 
+ marathon pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-e
+ nergetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w13d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:27 km EASY
+DESCRIPTION:Marathon\, medium. Week 13 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w14d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 14 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w14d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:4 km + 10x (500 m 10T / 500 m EASY) + 4 km
+DESCRIPTION:Marathon\, medium. Week 14 of 20\nEASY: easy run\n10T: 10 km r
+ ace pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-energe
+ tic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w14d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 14 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w14d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:19 km EASY
+DESCRIPTION:Marathon\, medium. Week 14 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w14d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 14 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w14d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:3 km + 7 km T (5 km MT + 2 km HT) + 3 km
+DESCRIPTION:Marathon\, medium. Week 14 of 20\nHT: half marathon pace\nMT: 
+ marathon pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-e
+ nergetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w14d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:28 km EASY
+DESCRIPTION:Marathon\, medium. Week 14 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w15d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 15 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w15d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:4 km + 14x (500 m 10T / 500 m EASY) + 4 km
+DESCRIPTION:Marathon\, medium. Week 15 of 20\nEASY: easy run\n10T: 10 km r
+ ace pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-energe
+ tic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w15d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 15 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w15d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:20 km EASY
+DESCRIPTION:Marathon\, medium. Week 15 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w15d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 15 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w15d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:3 km + 8 km T (5 km MT + 3 km HT) + 3 km
+DESCRIPTION:Marathon\, medium. Week 15 of 20\nHT: half marathon pace\nMT: 
+ marathon pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-e
+ nergetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w15d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:29 km EASY
+DESCRIPTION:Marathon\, medium. Week 15 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w16d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 16 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w16d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:9 km EASY
+DESCRIPTION:Marathon\, medium. Week 16 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w16d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 16 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w16d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:13 km EASY
+DESCRIPTION:Marathon\, medium. Week 16 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w16d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 16 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w16d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:11 km EASY
+DESCRIPTION:Marathon\, medium. Week 16 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w16d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:17 km EASY
+DESCRIPTION:Marathon\, medium. Week 16 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w17d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 17 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w17d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:20 km EASY
+DESCRIPTION:Marathon\, medium. Week 17 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w17d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 17 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w17d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:22 km EASY
+DESCRIPTION:Marathon\, medium. Week 17 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w17d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 17 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w17d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:3 km + 6 km T (4 km MT + 2 km HT) + 4 km
+DESCRIPTION:Marathon\, medium. Week 17 of 20\nHT: half marathon pace\nMT: 
+ marathon pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-e
+ nergetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w17d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:30 km EASY
+DESCRIPTION:Marathon\, medium. Week 17 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w18d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 18 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w18d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:20 km EASY
+DESCRIPTION:Marathon\, medium. Week 18 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w18d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 18 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w18d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:24 km EASY
+DESCRIPTION:Marathon\, medium. Week 18 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w18d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 18 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w18d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:3 km + 7 km T (4 km MT + 3 km HT) + 4 km
+DESCRIPTION:Marathon\, medium. Week 18 of 20\nHT: half marathon pace\nMT: 
+ marathon pace\nT: tempo run\n\nhttps://rimirigamarathon.com/en/elektrum-e
+ nergetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w18d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:30 km EASY
+DESCRIPTION:Marathon\, medium. Week 18 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w19d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 19 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w19d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:15 km EASY
+DESCRIPTION:Marathon\, medium. Week 19 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w19d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 19 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w19d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:18 km EASY
+DESCRIPTION:Marathon\, medium. Week 19 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w19d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 19 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w19d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:3 km + 5 km HT + 4 km
+DESCRIPTION:Marathon\, medium. Week 19 of 20\nHT: half marathon pace\n\nht
+ tps://rimirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w19d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:25 km EASY
+DESCRIPTION:Marathon\, medium. Week 19 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w20d1@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 20 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w20d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:12 km EASY
+DESCRIPTION:Marathon\, medium. Week 20 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w20d3@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 20 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w20d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:8 km EASY
+DESCRIPTION:Marathon\, medium. Week 20 of 20\nEASY: easy run\n\nhttps://ri
+ mirigamarathon.com/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w20d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Rest day
+DESCRIPTION:Marathon\, medium. Week 20 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w20d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:2 km + 3x (150 m MT / 150 m EASY) + 2 km. 24 h before start!
+DESCRIPTION:Marathon\, medium. Week 20 of 20\nEASY: easy run\nMT: marathon
+  pace\n!: acceleration\n\nhttps://rimirigamarathon.com/en/elektrum-energe
+ tic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-42-medium-en-w20d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Race day: Rimi Riga Marathon
+DESCRIPTION:Marathon\, medium. Week 20 of 20\n\nhttps://rimirigamarathon.c
+ om/en/elektrum-energetic-training-plans/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

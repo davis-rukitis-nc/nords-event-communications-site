@@ -1,0 +1,334 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rimi Riga Marathon//Elektrum training plans 2027//LV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Elektrum treniņu plāns: 10 km iesācējiem
+X-WR-CALNAME:Elektrum treniņu plāns: 10 km iesācējiem
+X-WR-TIMEZONE:Europe/Riga
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w1d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:6x: 2min W + 5min VS. Treniņš jāpabeidz ar 2min W
+DESCRIPTION:10 km iesācējiem. 1. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\nT: tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/elektru
+ m-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w1d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:6x: 1min W + 6min VS. Treniņš jāpabeidz ar 2min W
+DESCRIPTION:10 km iesācējiem. 1. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\nT: tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/elektru
+ m-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w1d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:4x: 2min W + 8min VS. Treniņš jāpabeidz ar 3min W
+DESCRIPTION:10 km iesācējiem. 1. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\nT: tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/elektru
+ m-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w1d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:40min pastaiga
+DESCRIPTION:10 km iesācējiem. 1. nedēļa no 8\n\nhttps://rimirigamarath
+ on.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w2d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:7x: 1min W + 5min VS. Treniņš jāpabeidz ar 2min W
+DESCRIPTION:10 km iesācējiem. 2. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\nT: tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/elektru
+ m-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w2d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:6x: 2min W + 4min VS + 1min 10T. Treniņš jāpabeidz ar 2min W
+DESCRIPTION:10 km iesācējiem. 2. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\n10T: 10 km sacensību temps\nT: tempa skrējiens\n\nhttps://ri
+ mirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w2d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:4x: 2min W + 12min VS. Treniņš jāpabeidz ar 3min W
+DESCRIPTION:10 km iesācējiem. 2. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\nT: tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/elektru
+ m-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w2d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:50min pastaiga
+DESCRIPTION:10 km iesācējiem. 2. nedēļa no 8\n\nhttps://rimirigamarath
+ on.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w3d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:4x: 1min W + 8min VS. Treniņš jāpabeidz ar 2min W
+DESCRIPTION:10 km iesācējiem. 3. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\nT: tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/elektru
+ m-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w3d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:7x: 1min W + 3min VS + 2min 10T. Treniņš jāpabeidz ar 5min W
+DESCRIPTION:10 km iesācējiem. 3. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\n10T: 10 km sacensību temps\nT: tempa skrējiens\n\nhttps://ri
+ mirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w3d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:4x: 1min W + 15min VS. Treniņš jāpabeidz ar 3min W
+DESCRIPTION:10 km iesācējiem. 3. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\nT: tempa skrējiens\n\nhttps://rimirigamarathon.com/lv/elektru
+ m-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w3d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:60min pastaiga
+DESCRIPTION:10 km iesācējiem. 3. nedēļa no 8\n\nhttps://rimirigamarath
+ on.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w4d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:3min W + 4km VS + 3min W
+DESCRIPTION:10 km iesācējiem. 4. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-
+ plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w4d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:3min W + 3x (800m 10T + 200m W + 200m VS) + 500m VS + 3min W
+DESCRIPTION:10 km iesācējiem. 4. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\n10T: 10 km sacensību temps\nT: tempa skrējiens\n\nhttps://ri
+ mirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w4d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:3min W + 6km VS + 3min W
+DESCRIPTION:10 km iesācējiem. 4. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-
+ plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w5d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:2x: 1min W + 2km VS
+DESCRIPTION:10 km iesācējiem. 5. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-
+ plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w5d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:3min W + 2km VS + 3x (500m 5T + 200m W + 300m VS) + 1km VS + 3min 
+ W
+DESCRIPTION:10 km iesācējiem. 5. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\n5T: 5 km sacensību temps\nT: tempa skrējiens\n\nhttps://rimi
+ rigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w5d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:3min W + 3km VS + 2km 10T + 1km VS + 3min W
+DESCRIPTION:10 km iesācējiem. 5. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\n10T: 10 km sacensību temps\nT: tempa skrējiens\n\nhttps://ri
+ mirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w5d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:60min pastaiga
+DESCRIPTION:10 km iesācējiem. 5. nedēļa no 8\n\nhttps://rimirigamarath
+ on.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w6d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:3min W + 5km + 3min W
+DESCRIPTION:10 km iesācējiem. 6. nedēļa no 8\nW: iešana\n\nhttps://ri
+ mirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w6d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:3min W + 2km VS + 3x (800m 5T + 200m W + 200m VS) + 1km VS + 3min 
+ W
+DESCRIPTION:10 km iesācējiem. 6. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\n5T: 5 km sacensību temps\nT: tempa skrējiens\n\nhttps://rimi
+ rigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w6d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:3min W + 2km VS + 2km 10T + 1min W + 2km 10T + 1km VS + 3min W
+DESCRIPTION:10 km iesācējiem. 6. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\n10T: 10 km sacensību temps\nT: tempa skrējiens\n\nhttps://ri
+ mirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w6d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:70min pastaiga
+DESCRIPTION:10 km iesācējiem. 6. nedēļa no 8\n\nhttps://rimirigamarath
+ on.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w7d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:3min W + 6km + 3min W
+DESCRIPTION:10 km iesācējiem. 7. nedēļa no 8\nW: iešana\n\nhttps://ri
+ mirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w7d4@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:1min W + 2km VS + 3x (1km 5T + 200m W + 300m VS) + 1km VS + 1min W
+DESCRIPTION:10 km iesācējiem. 7. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\n5T: 5 km sacensību temps\nT: tempa skrējiens\n\nhttps://rimi
+ rigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w7d6@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:3min W + 3\,5km VS + 3min W + 4km VS + 3min W
+DESCRIPTION:10 km iesācējiem. 7. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-
+ plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w7d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:60min pastaiga
+DESCRIPTION:10 km iesācējiem. 7. nedēļa no 8\n\nhttps://rimirigamarath
+ on.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w8d2@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:3min W + 2km VS + 2km 10T + 1km VS + 3min W
+DESCRIPTION:10 km iesācējiem. 8. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\n10T: 10 km sacensību temps\nT: tempa skrējiens\n\nhttps://ri
+ mirigamarathon.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w8d5@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:3min W + 4km VS + 3min W
+DESCRIPTION:10 km iesācējiem. 8. nedēļa no 8\nVS: viegls skrējiens\nW
+ : iešana\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-treninu-
+ plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-easy-lv-w8d7@elektrum-plans.rimirigamarathon
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Sacensību diena: Rimi Rīgas maratons
+DESCRIPTION:10 km iesācējiem. 8. nedēļa no 8\n\nhttps://rimirigamarath
+ on.com/lv/elektrum-energiskie-treninu-plani/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
