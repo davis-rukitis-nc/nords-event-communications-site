@@ -95,8 +95,9 @@ details[open] summary svg{transform:rotate(45deg)}
 .facts dd{font-weight:620}
 .faq dt{font-weight:680}
 footer{background:var(--red);color:white}
-footer .wrap{min-height:105px;justify-content:space-between;gap:17px;font-size:14px}
-footer img{width:123px;height:auto}
+footer .wrap{min-height:76px;justify-content:space-between;gap:17px;font-size:15px}
+footer a{color:white;font-weight:640;padding:12px 0}
+footer img{width:112px;height:auto}
 .icon-btn{width:40px;height:40px;align-items:center;justify-content:center;border-radius:50%}
 .icon-btn{display:inline-flex;border:1px solid var(--rule)}
 .inline{font-size:15px;width:fit-content}
@@ -324,10 +325,8 @@ footer img{width:123px;height:auto}
  .group img,.guide img{aspect-ratio:auto}
  .faq dl{font-size:14px;gap:8px 10px}
  summary{font-size:16px}
- footer .wrap{display:grid;grid-template-columns:1fr 1fr;padding-block:26px;font-size:13px}
+ footer .wrap{min-height:68px;font-size:14px}
  footer img{width:100px}
- footer .wrap>img{justify-self:end}
- footer span{grid-row:2;grid-column:span 2}
  .finder{padding-block:20px 34px}
  .view-bar{gap:10px;padding:9px 12px}
  .view-title h1{font-size:16px}
