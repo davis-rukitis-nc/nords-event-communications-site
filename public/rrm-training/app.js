@@ -171,13 +171,15 @@ function match(a){
  const able=ready(goal), short=!able.length, level=able.at(-1);
  const main=short?plansFor(goal)[0]:best(able);
  const fits=!short&&main.max<=days, exact=fits&&main===level;
+ // Close: at least half of the running the plan needs, and 16 weeks or more left to build up.
+ const close=short&&runs*2>=required[goal][main.n]&&race-today()>=16*7*day;
  let others=[];
  if(short){
   const d=shorter.find(x=>ready(x).length);
   others=[best(ready(d)),...shorter.filter(x=>x>d).map(x=>plansFor(x)[0])];
  }else if(!fits)others=[goal,...shorter.slice(0,1)].flatMap(plansFor).filter(p=>p.max<main.max&&p.n<=main.n);
  else if(!exact)others=plansFor(goal).filter(p=>Math.abs(p.n-main.n)===1);
- return {goal,days,main,level,exact,fits,short,keys:exact?[]:[main.key,...others.map(p=>p.key).slice(0,2)]};
+ return {goal,days,main,level,exact,fits,short,close,keys:exact?[]:[main.key,...others.map(p=>p.key).slice(0,2)]};
 }
 const daysNeeded = p => t('Lai programmu izpildītu pilnībā, vajag '+p.daysText+' dienas nedēļā.','To follow the full programme you need '+p.daysText+' days a week.')
  +(p.rhythm.filter(x=>x==='walk').length===1?t(' Viena no tām ir pastaiga.',' One of them is a walk.'):'');
@@ -193,7 +195,9 @@ function result(a){
  if(swapped)text.push(commitment(p),daysNeeded(p));
  else if(m.exact)text.push(t('Atbilst tavam skriešanas apjomam un pieejamajām treniņu dienām.','Matches your current running volume and available training days.'));
  else{
-  if(m.short)text.push(t('Šis plāns domāts tiem, kas jau noskrien vismaz '+from+' km nedēļā. Tu pašlaik skrien mazāk, tāpēc palielini apjomu pakāpeniski vai sāc ar īsāku distanci.','This plan is for runners who already cover at least '+from+' km a week. You run less right now, so build up gradually or start with a shorter distance.'));
+  if(m.short)text.push(t('Šis plāns domāts tiem, kas jau noskrien vismaz '+from+' km nedēļā.','This plan is for runners who already cover at least '+from+' km a week.'),
+   m.close?t('Vēl vari paspēt sagatavoties, ja apjomu palielini pakāpeniski un seko līdzi pašsajūtai. Lēmums ir tavs.','You still have time to get ready if you build up gradually and pay attention to how you feel. The decision is yours.')
+   :t('Tev tas būtu liels solis. Atbildīgāk ir sākt ar īsāku distanci, bet lēmums ir tavs.','For you it would be a big step. Starting with a shorter distance is more responsible, but the decision is yours.'));
   if(p.max>m.days)text.push(daysNeeded(p));
   else if(m.fits&&p!==m.level)text.push(t('Šis plāns iekļaujas tavās '+m.days+' dienās. Plānam “'+m.level.label+'” vajag līdz '+m.level.max+'.','This one fits your '+m.days+' days. The '+m.level.label+' plan needs up to '+m.level.max+'.'));
  }
