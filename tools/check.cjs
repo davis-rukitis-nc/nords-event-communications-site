@@ -18,10 +18,23 @@ const base = (process.argv[2] || 'http://localhost:8787/rrm-training/').replace(
   };
   const answer = async (page, answers) => { for (const a of answers) { await page.click(`[data-index="${a}"]`); await page.click('[data-action=next]'); } };
   const jobs = {
-    'finder: every combination ends in a suitable plan': async () => {
+    'finder: every combination keeps the chosen distance and says what the plan takes': async () => {
       const page = await open(1280, '');
-      const bad = await page.evaluate(() => { let n = 0; for (const l of ['lv', 'en']) { lang = l; for (let d = 0; d < 4; d++) for (let v = 0; v < 4; v++) for (let k = 0; k < 6; k++) { const m = match([d, v, k]), h = result([d, v, k]); if (!m.main || required[m.main.d][m.main.n] > volume[distances[d]][v] || m.fits !== (m.main.max <= k + 2) || /undefined|NaN/.test(h)) n++; } } return n; });
-      if (bad) problems.push(bad + ' finder results are wrong');
+      const bad = await page.evaluate(() => {
+        const out = [];
+        for (const l of ['lv', 'en']) { lang = l; for (let d = 0; d < 4; d++) for (let v = 0; v < 4; v++) for (let k = 0; k < 6; k++) {
+          finder = {answers: [d, v, k], choice: null, pick: ''};
+          const m = match([d, v, k]), h = result([d, v, k]), goal = distances[d], needs = required[goal][m.main.n], runs = volume[goal][v], say = x => out.push(`finder ${l} ${goal} km, answer ${v + 1}, ${k + 2} days: ${x}`);
+          if (m.main.d !== goal) say('gives ' + m.main.key);
+          if (/undefined|NaN/.test(h)) say('broken text');
+          if (m.fits !== (needs <= runs && m.main.max <= k + 2)) say(`calls ${m.main.key} ${m.fits ? '' : 'not '}a fit`);
+          if (needs > runs && !h.includes(needs + ' km')) say('does not say how much running it takes');
+          if (m.main.max > k + 2 && !h.includes(m.main.daysText + (l === 'lv' ? ' dien' : ' days'))) say('does not say how many days it takes');
+          if (m.keys.some(x => distances.indexOf(plan(x).d) < d - 1 && needs <= runs)) say('offers a much shorter distance: ' + m.keys);
+        } }
+        return out;
+      });
+      problems.push(...bad.slice(0, 6), ...(bad.length > 6 ? [`and ${bad.length - 6} more finder results`] : []));
     },
     'plan tables and calendar files match schedules.js': async () => {
       const page = await open(1280, '');
@@ -48,7 +61,7 @@ const base = (process.argv[2] || 'http://localhost:8787/rrm-training/').replace(
     },
     'visit on a computer': async () => {
       const page = await open(1280, '?lang=lv');
-      await page.click('.find-cta .button'); await answer(page, [2, 0, 0]); await page.click('[data-pick]'); await page.click('.match-links a'); await page.waitForSelector('.catalogue');
+      await page.click('.find-cta .button'); await answer(page, [2, 0, 0]); await page.click('[data-pick]'); await page.click('.match-links a'); await page.waitForSelector('.catalogue'); await page.click('[data-distance="21"]');
       await page.click('.open-plan .red');
       await page.waitForSelector('.view-pages canvas'); await page.click('.view-tabs a:first-child'); await page.waitForSelector('.sheet table'); await page.click('.cal-link'); await page.waitForSelector('.settings');
       await page.click('[data-method=file]'); const [file] = await Promise.all([page.waitForEvent('download'), page.click('.settings>.button')]);
@@ -80,6 +93,14 @@ const base = (process.argv[2] || 'http://localhost:8787/rrm-training/').replace(
       await page.click('.open-plan .red'); await page.waitForSelector('.sheet table,.view-pages canvas'); if (!page.url().includes('solo')) problems.push('embed opens ' + page.url());
       const head = (await page.request.get(base + 'embed/')).headers(), csp = head['content-security-policy'] || '';
       log.push('embed allowed on: ' + ((csp.match(/frame-ancestors ([^;]*)/) || [])[1] || 'ANY SITE (no frame-ancestors header)'));
+    },
+    'the longest result fits the frame on the marathon site': async () => {
+      // Sizes of the iframe there on phones from 320 to 390 px and on a computer.
+      for (const [w, h] of [[280, 730], [335, 730], [350, 730], [788, 640]]) for (const l of ['lv', 'en']) for (const v of [0, 1]) {
+        const page = await open(w, 'embed/?lang=' + l, h); await answer(page, [3, v, 1]);
+        const over = await page.$eval('.find-panel', e => e.scrollHeight - e.clientHeight); if (over > 0) problems.push(`embed result is ${over}px too tall at ${w}x${h} ${l}, answer ${v + 1}`);
+        await page.context().close();
+      }
     },
     'nothing wider than the screen': async () => {
       const page = await open(1280, '');
