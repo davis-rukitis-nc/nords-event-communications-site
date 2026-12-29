@@ -141,7 +141,8 @@ function footer(){
  return `<footer><div class="wrap"><a href="https://rimirigamarathon.com/${lang}/">rimirigamarathon.com</a><img src="assets/brand/elektrum-white.svg" alt="Elektrum"></div></footer>`;
 }
 // What each finder answer and each plan stands for. Hours a week for 6 km, km a week for the rest.
-const volume = {6:[0,0,1,2],10:[0,0,10,20],21:[0,10,20,40],42:[0,20,40,60]};
+// "Up to 20 km" for the marathon counts as 10, like "10–20 km" does for the half marathon.
+const volume = {6:[0,0,1,2],10:[0,0,10,20],21:[0,10,20,40],42:[10,20,40,60]};
 const required = {6:[0,1,2],10:[0,10,20],21:[0,20,40],42:[0,40,60]};
 const plansFor = d => levels.map((_,n)=>keyFor(d,n)).filter(id).map(plan);
 function volumeAnswers(d){
@@ -161,20 +162,22 @@ function question(a){
  return {title:t('Cik dienas nedēļā vari trenēties?','How many days a week can you train?'),values:['1–2','3','4','5','6','7'],
   hint:t(name+' plāniem vajag '+low+'–'+high+' dienas nedēļā'+(walks?', ieskaitot pastaigas.':'.'),name+' plans use '+low+'–'+high+' days a week'+(walks?', walks included.':'.'))};
 }
-// Always ends in a plan the runner can open. If nothing fits, it names the nearest one and what it takes.
+// The chosen distance always comes first. If the runner is short of its lightest plan, the finder still shows
+// that plan, says what it takes, and offers shorter distances that are closer to the current running.
 function match(a){
- const goal=distances[a[0]], runs=volume[goal][a[1]], days=a[2]+2;
+ const goal=distances[a[0]], runs=volume[goal][a[1]], days=a[2]+2, shorter=distances.slice(0,a[0]).reverse();
  const ready=d=>plansFor(d).filter(p=>required[d][p.n]<=runs);
- const d=distances.slice(0,a[0]+1).reverse().find(x=>ready(x).length), able=ready(d), level=able.at(-1);
- const fitting=able.filter(p=>p.max<=days).at(-1);
- const least=Math.min(...able.map(p=>p.max));
- const main=fitting||able.filter(p=>p.max===least).at(-1);
- const exact=!!fitting&&d===goal&&main===level;
- const near=plansFor(d).filter(p=>Math.abs(p.n-main.n)===1);
- const lighter=distances.filter(x=>x<=d).flatMap(plansFor).filter(p=>p.max<main.max&&p.n<=main.n+1);
- const others=exact?[]:[...(d<goal?plansFor(goal).slice(0,1):[]),...(fitting?[]:lighter),...near];
- const keys=[...new Set(others.map(p=>p.key))].filter(k=>k!==main.key).slice(0,2);
- return {goal,days,main,level,exact,fits:!!fitting,stepped:d<goal,keys:exact?[]:[main.key,...keys]};
+ const best=list=>{const least=Math.min(...list.map(p=>p.max));return list.filter(p=>p.max<=days).at(-1)||list.filter(p=>p.max===least).at(-1)};
+ const able=ready(goal), short=!able.length, level=able.at(-1);
+ const main=short?plansFor(goal)[0]:best(able);
+ const fits=!short&&main.max<=days, exact=fits&&main===level;
+ let others=[];
+ if(short){
+  const d=shorter.find(x=>ready(x).length);
+  others=[best(ready(d)),...shorter.filter(x=>x>d).map(x=>plansFor(x)[0])];
+ }else if(!fits)others=[goal,...shorter.slice(0,1)].flatMap(plansFor).filter(p=>p.max<main.max&&p.n<=main.n);
+ else if(!exact)others=plansFor(goal).filter(p=>Math.abs(p.n-main.n)===1);
+ return {goal,days,main,level,exact,fits,short,keys:exact?[]:[main.key,...others.map(p=>p.key).slice(0,2)]};
 }
 const daysNeeded = p => t('Lai programmu izpildītu pilnībā, vajag '+p.daysText+' dienas nedēļā.','To follow the full programme you need '+p.daysText+' days a week.')
  +(p.rhythm.filter(x=>x==='walk').length===1?t(' Viena no tām ir pastaiga.',' One of them is a walk.'):'');
@@ -186,22 +189,21 @@ function rhythm(p){
 }
 function result(a){
  const m=match(a), swapped=m.keys.includes(finder.pick)&&finder.pick!==m.main.key, p=swapped?plan(finder.pick):m.main;
- const goalName=t({21:'Pusmaratona',42:'Maratona'}[m.goal],longName(m.goal)), from=required[m.goal][1];
- const text=[];
+ const from=required[m.goal][1], text=[];
  if(swapped)text.push(commitment(p),daysNeeded(p));
  else if(m.exact)text.push(t('Atbilst tavam skriešanas apjomam un pieejamajām treniņu dienām.','Matches your current running volume and available training days.'));
  else{
-  if(m.stepped)text.push(t(goalName+' plāni domāti tiem, kas jau noskrien vismaz '+from+' km nedēļā. Tavam pašreizējam apjomam vairāk der šis.',goalName+' plans are for runners already covering at least '+from+' km a week. This one suits your current running better.'));
-  if(!m.fits)text.push(daysNeeded(p));
-  else if(p!==m.level)text.push(t('Šis plāns iekļaujas tavās '+m.days+' dienās. Plānam “'+m.level.label+'” vajag līdz '+m.level.max+'.','This one fits your '+m.days+' days. The '+m.level.label+' plan needs up to '+m.level.max+'.'));
+  if(m.short)text.push(t('Šis plāns domāts tiem, kas jau noskrien vismaz '+from+' km nedēļā. Tu pašlaik skrien mazāk, tāpēc palielini apjomu pakāpeniski vai sāc ar īsāku distanci.','This plan is for runners who already cover at least '+from+' km a week. You run less right now, so build up gradually or start with a shorter distance.'));
+  if(p.max>m.days)text.push(daysNeeded(p));
+  else if(m.fits&&p!==m.level)text.push(t('Šis plāns iekļaujas tavās '+m.days+' dienās. Plānam “'+m.level.label+'” vajag līdz '+m.level.max+'.','This one fits your '+m.days+' days. The '+m.level.label+' plan needs up to '+m.level.max+'.'));
  }
- const label=swapped?t('Cits variants','Another option'):m.exact?t('Tavs plāns','Your plan'):!m.fits?t('Tuvākais plāns','Closest plan'):m.stepped?t('Sāc ar šo','Start with this'):t('Piemērots tavām dienām','Fits your days');
+ const label=swapped?t('Cits variants','Another option'):m.exact?t('Tavs plāns','Your plan'):!m.fits?t('Tuvākais plāns','Closest plan'):t('Piemērots tavām dienām','Fits your days');
  const others=m.keys.filter(k=>k!==p.key).map(plan).slice(0,embed?1:2);
  return `<div class="matched"><span class="overline">${label}</span>
  <h2 tabindex="-1">${p.description}</h2>
  <p>${text.join(' ')}</p>
  ${rhythm(p)}${actions(p)}
- ${others.length?`<div class="others"><b>${t('Citi varianti','Other options')}</b>${others.map(o=>`<button data-pick="${o.key}"><span><strong>${o.description}</strong><small>${commitment(o)}</small></span><em>${o.daysText} ${t('dienas','days')}</em></button>`).join('')}</div>`:''}
+ ${others.length?`<div class="others"><b>${m.short&&!swapped?t('Tuvāk tavam pašreizējam apjomam','Closer to your current running'):t('Citi varianti','Other options')}</b>${others.map(o=>`<button data-pick="${o.key}"><span><strong>${o.description}</strong><small>${commitment(o)}</small></span><em>${o.daysText} ${t('dienas','days')}</em></button>`).join('')}</div>`:''}
  ${a[2]===0?`<p class="one-day">${t('Ja sanāk tikai viena diena, pievienojies','Only have one day? Join the')} <a href="${embed?marathonSite('group'):'#group'}" ${embed?'target="_blank" rel="noopener"':''}>${t('svētdienas koptreniņam Mežaparkā','Sunday group session in Mežaparks')}</a>.</p>`:''}
  <div class="match-links">${embed?'':`<a class="inline" href="#plans/${p.d}">${t('Salīdzināt plānus','Compare plans')} ${icon('right',16)}</a>`}
  <button class="inline" data-action="restart">${t('Sākt no jauna','Start over')}</button></div></div>`;
