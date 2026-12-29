@@ -94,7 +94,7 @@ public/                  static assets (hero video, partner SVGs, legacy images)
 3. `pnpm migrate:create <short-name>` and commit the new file in `cms/migrations/`.
 4. Deploys run the migration automatically before building.
 
-## Training plans (Rimi Riga Marathon)
+## Elektrum Energetic Training Plans (Rimi Riga Marathon)
 
 `public/rrm-training/` is a static site of its own, served at `/rrm-training`. `/rrm-training/embed` is its finder alone, for an iframe on rimirigamarathon.com. That site is the only one allowed to frame it, and the embed is the only page here that may be framed (`next.config.mjs`).
 

@@ -10,13 +10,13 @@ const RACE = Date.UTC(2027, 4, 16), DAY = 86400000;
 const text = {
   lv: {
     level: {easy: 'iesācējiem', medium: 'vidēja slodze', advanced: 'augsta slodze'}, dist: {6: '6 km', 10: '10 km', 21: 'Pusmaratons', 42: 'Maratons'},
-    name: 'Elektrum treniņu plāns', week: (n, all) => `${n}. nedēļa no ${all}`, rest: 'Atpūta', race: 'Sacensību diena', marathon: 'Rimi Rīgas maratons',
+    name: 'Elektrum enerģiskais treniņu plāns', week: (n, all) => `${n}. nedēļa no ${all}`, rest: 'Atpūta', race: 'Sacensību diena', marathon: 'Rimi Rīgas maratons',
     page: 'https://rimirigamarathon.com/lv/elektrum-energiskie-treninu-plani/',
     codes: [['VS', 'viegls skrējiens'], ['ĻVS', 'ļoti viegls skrējiens'], ['W', 'iešana'], ['5T', '5 km sacensību temps'], ['6T', '6 km sacensību temps'], ['10T', '10 km sacensību temps'], ['PT', 'pusmaratona temps'], ['MT', 'maratona temps'], ['K!', 'paātrinājumi pret kāpumu'], ['!', 'paātrinājums'], ['TS', 'tempa skrējiens'], ['T', 'tempa skrējiens'], ['SVK', 'spēka vingrojumu komplekss']]
   },
   en: {
     level: {easy: 'easy', medium: 'medium', advanced: 'advanced'}, dist: {6: '6 km', 10: '10 km', 21: 'Half marathon', 42: 'Marathon'},
-    name: 'Elektrum training plan', week: (n, all) => `Week ${n} of ${all}`, rest: 'Rest day', race: 'Race day', marathon: 'Rimi Riga Marathon',
+    name: 'Elektrum Energetic Training Plan', week: (n, all) => `Week ${n} of ${all}`, rest: 'Rest day', race: 'Race day', marathon: 'Rimi Riga Marathon',
     page: 'https://rimirigamarathon.com/en/elektrum-energetic-training-plans/',
     codes: [['V EASY', 'very easy run'], ['EASY', 'easy run'], ['W', 'walk'], ['5T', '5 km race pace'], ['6T', '6 km race pace'], ['10T', '10 km race pace'], ['HT', 'half marathon pace'], ['MT', 'marathon pace'], ['H!', 'uphill accelerations'], ['!', 'acceleration'], ['T', 'tempo run'], ['SE', 'strength exercises']]
   }
@@ -38,7 +38,7 @@ const uses = (s, code) => new RegExp('(^|[^A-ZĻ])' + (code === '!' ? '(?<!K|H)\
 function calendar(key, lang, withRest) {
   const [d, level] = key.split('-'), t = text[lang], weeks = window.SCHEDULES[key][lang];
   const plan = t.dist[d] + (lang === 'lv' && level === 'easy' ? ' ' : ', ') + t.level[level], from = RACE - (weeks.length * 7 - 1) * DAY;
-  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', `PRODID:-//Rimi Riga Marathon//Elektrum training plans 2027//${lang.toUpperCase()}`, 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', `PRODID:-//Rimi Riga Marathon//Elektrum Energetic Training Plans 2027//${lang.toUpperCase()}`, 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
     'NAME:' + escape(`${t.name}: ${plan}`), 'X-WR-CALNAME:' + escape(`${t.name}: ${plan}`), 'X-WR-TIMEZONE:Europe/Riga', 'REFRESH-INTERVAL;VALUE=DURATION:P1D', 'X-PUBLISHED-TTL:P1D'];
   let count = 0;
   weeks.forEach((week, w) => week.forEach((s, i) => {

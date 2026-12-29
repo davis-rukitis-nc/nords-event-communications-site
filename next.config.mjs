@@ -84,7 +84,7 @@ const nextConfig = {
   // search engines. Pink Noise Riga guest guide: public/pnr-riga-guide/.
   // Baltic Wine & Drinks Awards producer menus: public/bwda/menu/<name>.html → /bwda/menu/<name>.
   // Riga Wine & Champagne autumn 2026 booklet (flipbook): public/rwch-rudens-2026/.
-  // Rimi Riga Marathon training plans: public/rrm-training/. The one static page search engines may index,
+  // Elektrum Energetic Training Plans (Rimi Riga Marathon): public/rrm-training/. The one static page search engines may index,
   // except its embed, which is only a fragment for an iframe.
   async rewrites() {
     return [

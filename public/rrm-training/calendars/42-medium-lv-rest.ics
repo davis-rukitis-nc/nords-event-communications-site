@@ -1,10 +1,11 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Rimi Riga Marathon//Elektrum training plans 2027//LV
+PRODID:-//Rimi Riga Marathon//Elektrum Energetic Training Plans 2027//LV
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-NAME:Elektrum treniņu plāns: Maratons\, vidēja slodze
-X-WR-CALNAME:Elektrum treniņu plāns: Maratons\, vidēja slodze
+NAME:Elektrum enerģiskais treniņu plāns: Maratons\, vidēja slodze
+X-WR-CALNAME:Elektrum enerģiskais treniņu plāns: Maratons\, vidēja slo
+ dze
 X-WR-TIMEZONE:Europe/Riga
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D

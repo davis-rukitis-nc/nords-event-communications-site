@@ -1,10 +1,10 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Rimi Riga Marathon//Elektrum training plans 2027//EN
+PRODID:-//Rimi Riga Marathon//Elektrum Energetic Training Plans 2027//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-NAME:Elektrum training plan: 6 km\, easy
-X-WR-CALNAME:Elektrum training plan: 6 km\, easy
+NAME:Elektrum Energetic Training Plan: 6 km\, easy
+X-WR-CALNAME:Elektrum Energetic Training Plan: 6 km\, easy
 X-WR-TIMEZONE:Europe/Riga
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D

@@ -1,5 +1,5 @@
 'use strict';
-// Elektrum training plans: plan list, finder, calendar view and PDF viewer. No personal data is stored or sent.
+// Elektrum Energetic Training Plans: plan list, finder, calendar view and PDF viewer. No personal data is stored or sent.
 const app = document.querySelector('#app');
 const distances = [6, 10, 21, 42];
 const levels = ['easy','medium','advanced'];
@@ -251,7 +251,7 @@ function weekView(p){
 }
 function calendarSettings(p){
  const sub=method==='subscribe', count=rest?p.weeks.length*7:p.count, file=calendarFile(p), feed=file.replace(/^https?:/,'webcal:');
- const name=encodeURIComponent(t('Elektrum treniņu plāns: ','Elektrum training plan: ')+p.description), web=encodeURIComponent(file);
+ const name=encodeURIComponent(t('Elektrum enerģiskais treniņu plāns: ','Elektrum Energetic Training Plan: ')+p.description), web=encodeURIComponent(file);
  const add=(href,text)=>`<a class="button red" href="${href}" ${href.startsWith('webcal')?'':'target="_blank" rel="noopener"'}>${text}</a>`;
  const steps=[
   `<p>${t('Atver šo lapu datorā, jo Google Calendar lietotnē tālrunī kalendāru abonēt nevar. Pēc pievienošanas treniņi būs redzami arī tālrunī.','Open this page on a computer, because the Google Calendar phone app can’t subscribe to a calendar. Once added, the sessions also show on your phone.')}</p>${add('https://calendar.google.com/calendar/render?cid='+encodeURIComponent(feed),t('Pievienot Google Calendar','Add to Google Calendar'))}`,
