@@ -136,9 +136,9 @@ function more(){
  <dl class="facts"><div><dt>${t('Vieta','Where')}</dt><dd>Mežaparks</dd></div><div><dt>${t('Laiks','When')}</dt><dd>${t('Svētdienās plkst. 10.00','Sundays at 10 am')}</dd></div><div><dt>${t('Ilgums','Duration')}</dt><dd>${t('Aptuveni viena stunda','About one hour')}</dd></div><div><dt>${t('Iesācējiem','Beginners')}</dt><dd>${t('Pieejama iesācēju grupa','Beginner group available')}</dd></div></dl></div>
  <img src="assets/group.jpg" loading="lazy" alt="${t('Skrējēji Mežaparkā','Runners in Mežaparks')}"></section>`;
 }
-// The marathon logo is already in the header, and on short pages both would be on one screen.
-function footer(){
- return `<footer><div class="wrap"><a href="https://rimirigamarathon.com/${lang}/">rimirigamarathon.com</a><img src="assets/brand/elektrum-white.svg" alt="Elektrum"></div></footer>`;
+// Each logo once per screen: the marathon's is in the header, Elektrum's is in the finder when that is open.
+function footer(inFinder){
+ return `<footer><div class="wrap"><a href="https://rimirigamarathon.com/${lang}/">rimirigamarathon.com</a>${inFinder?'':'<img src="assets/brand/elektrum-white.svg" alt="Elektrum">'}</div></footer>`;
 }
 // What each finder answer and each plan stands for. Hours a week for 6 km, km a week for the rest.
 // "Up to 20 km" for the marathon counts as 10, like "10–20 km" does for the half marathon.
@@ -196,7 +196,7 @@ function result(a){
  else if(m.exact)text.push(t('Atbilst tavam skriešanas apjomam un pieejamajām treniņu dienām.','Matches your current running volume and available training days.'));
  else{
   if(m.short)text.push(t('Šis plāns domāts tiem, kas jau noskrien vismaz '+from+' km nedēļā.','This plan is for runners who already cover at least '+from+' km a week.'),
-   m.close?t('Vēl vari paspēt sagatavoties, ja apjomu palielini pakāpeniski un seko līdzi pašsajūtai. Lēmums ir tavs.','You still have time to get ready if you build up gradually and pay attention to how you feel. The decision is yours.')
+   m.close?t('Vēl vari paspēt, ja apjomu palielini pakāpeniski un seko līdzi pašsajūtai. Lēmums ir tavs.','There’s still time if you build up gradually and pay attention to how you feel. The decision is yours.')
    :t('Tev tas būtu liels solis. Atbildīgāk ir sākt ar īsāku distanci, bet lēmums ir tavs.','For you it would be a big step. Starting with a shorter distance is more responsible, but the decision is yours.'));
   if(p.max>m.days)text.push(daysNeeded(p));
   else if(m.fits&&p!==m.level)text.push(t('Šis plāns iekļaujas tavās '+m.days+' dienās. Plānam “'+m.level.label+'” vajag līdz '+m.level.max+'.','This one fits your '+m.days+' days. The '+m.level.label+' plan needs up to '+m.level.max+'.'));
@@ -227,7 +227,7 @@ function finderPanel(){
 }
 function finderView(){
  return `<section class="finder" id="finder"><div class="wrap find-in">
- <div class="find-photo">${photos.map((f,i)=>`<img src="assets/finder/${f}.webp" alt="" class="${i===finder.answers.length?'on':''}">`).join('')}<span>${icon('compass',32)}${t('Plāna izvēle','Plan finder')}</span>${embed?'<img class="brand" src="assets/brand/elektrum-white.svg" alt="Elektrum">':''}</div>
+ <div class="find-photo">${photos.map((f,i)=>`<img src="assets/finder/${f}.webp" alt="" class="${i===finder.answers.length?'on':''}">`).join('')}<span>${icon('compass',32)}${t('Plāna izvēle','Plan finder')}</span><div class="find-brand"><img class="brand" src="assets/brand/elektrum.svg" alt="Elektrum"><b>${t('Enerģiskie treniņu plāni','Energetic Training Plans')}</b></div></div>
  ${finderPanel()}</div></section>`;
 }
 const providers=['Google Calendar','Apple Calendar','Outlook',''];
@@ -404,7 +404,7 @@ function display(move=true){
  if(cal&&move)week=Math.min(Math.max(weekNow(plan(slug)),0),plan(slug).total-1);
  document.title=(view||cal?plan(slug).description:find?finderName():title())+' | '+t('Rimi Rīgas maratons','Rimi Riga Marathon');
  if(embed){app.innerHTML=`<main>${finderView()}</main>`;return}
- app.innerHTML=view?(asPdf?viewer:planSheet)(plan(slug)):solo&&cal?calendar(slug):header()+(cal?calendar(slug):find?`<main class="finder-page">${finderView()}</main>`:`<main>${hero()}${finderBlock()}${catalogue()}${more()}</main>`)+footer();
+ app.innerHTML=view?(asPdf?viewer:planSheet)(plan(slug)):solo&&cal?calendar(slug):header()+(cal?calendar(slug):find?`<main class="finder-page">${finderView()}</main>`:`<main>${hero()}${finderBlock()}${catalogue()}${more()}</main>`)+footer(find);
  if(asPdf)showPdf(plan(slug));
  if(move)jump(cal||find?'top':route);
 }

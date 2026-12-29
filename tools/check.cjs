@@ -94,6 +94,14 @@ const base = (process.argv[2] || 'http://localhost:8787/rrm-training/').replace(
       const head = (await page.request.get(base + 'embed/')).headers(), csp = head['content-security-policy'] || '';
       log.push('embed allowed on: ' + ((csp.match(/frame-ancestors ([^;]*)/) || [])[1] || 'ANY SITE (no frame-ancestors header)'));
     },
+    'the longest result fits the frame on the marathon site': async () => {
+      // Sizes of the iframe there on phones from 320 to 390 px and on a computer.
+      for (const [w, h] of [[280, 730], [335, 730], [350, 730], [788, 640]]) for (const l of ['lv', 'en']) for (const v of [0, 1]) {
+        const page = await open(w, 'embed/?lang=' + l, h); await answer(page, [3, v, 1]);
+        const over = await page.$eval('.find-panel', e => e.scrollHeight - e.clientHeight); if (over > 0) problems.push(`embed result is ${over}px too tall at ${w}x${h} ${l}, answer ${v + 1}`);
+        await page.context().close();
+      }
+    },
     'nothing wider than the screen': async () => {
       const page = await open(1280, '');
       for (const w of [320, 390, 721, 768, 899, 1100, 1440]) for (const h of ['', '#plans/21', '#finder', '#view/42-advanced/table', '#view/42-advanced/pdf', '#calendar/10-easy']) {
