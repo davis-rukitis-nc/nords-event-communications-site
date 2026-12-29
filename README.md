@@ -94,6 +94,16 @@ public/                  static assets (hero video, partner SVGs, legacy images)
 3. `pnpm migrate:create <short-name>` and commit the new file in `cms/migrations/`.
 4. Deploys run the migration automatically before building.
 
+## Elektrum Energetic Training Plans (Rimi Riga Marathon)
+
+`public/rrm-training/` is a static site of its own, served at `/rrm-training`. `/rrm-training/embed` is its finder alone, for an iframe on rimirigamarathon.com. That site is the only one allowed to frame it, and the embed is the only page here that may be framed (`next.config.mjs`).
+
+- Sessions are in `assets/schedules.js`. After a change run `node tools/make-calendars.cjs`. People subscribe to the files in `calendars/`, so never rename or remove them before 16 May 2027.
+- The 6 and 10 km PDFs are still to come: add them to `assets/plans/` (`6-easy-lv.pdf` and so on), then add `6` and `10` to `pdfReady` in `app.js`.
+- After changing `app.js`, `styles.css` or `schedules.js`, raise its `?v=` in `index.html` and `embed/index.html`.
+- `node tools/check.cjs <address>/rrm-training/` checks everything in a browser. Run it before every release.
+- `node tools/make-wordpress.cjs <folder>` makes the blocks to paste into rimirigamarathon.com.
+
 ## Hero video
 
 Re-encode from a master with:

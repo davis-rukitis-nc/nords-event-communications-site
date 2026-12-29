@@ -111,6 +111,30 @@ test.describe("Smoke", () => {
   })
 })
 
+test.describe("Training plans", () => {
+  test("only the embed may be framed, and only by the marathon website", async ({ request }) => {
+    const embed = (await request.get("/rrm-training/embed?lang=lv")).headers()
+    expect(embed["content-security-policy"]).toContain(
+      "frame-ancestors https://rimirigamarathon.com https://www.rimirigamarathon.com;",
+    )
+    expect(embed["x-frame-options"]).toBeUndefined()
+    expect(embed["x-content-type-options"]).toBe("nosniff")
+    for (const path of ["/", "/rrm-training", "/rrm-training/embed/index.html", "/rrm-training/embedded"]) {
+      const headers = (await request.get(path)).headers()
+      expect(headers["x-frame-options"], path).toBe("DENY")
+      expect(headers["content-security-policy"], path).toContain("frame-ancestors 'none'")
+    }
+  })
+
+  test("the page may be indexed, the embed may not", async ({ page, request }) => {
+    const res = await page.goto("/rrm-training?lang=en")
+    expect(res?.headers()["x-robots-tag"]).toBeUndefined()
+    await expect(page.locator('meta[name="robots"]')).toHaveCount(0)
+    await expect(page.locator("h1")).toContainText("Training Plans")
+    expect((await request.get("/rrm-training/embed")).headers()["x-robots-tag"]).toContain("noindex")
+  })
+})
+
 test.describe("CMS", () => {
   test("admin login page loads without CSP violations", async ({ page }) => {
     const violations: string[] = []
