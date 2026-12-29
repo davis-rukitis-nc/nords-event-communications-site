@@ -100,7 +100,7 @@ function actions(p){
  return `<div class="plan-actions"><div class="open-plan ${pdf?'':'no-pdf'}"><a class="button red" href="${embed?'?lang='+lang+'&solo':''}#view/${p.key}" ${embed?'target="_top"':''} aria-label="${t('Atvērt plānu','Open plan')}: ${p.description}">${t('Atvērt plānu','Open plan')}</a>
  ${pdf?`<a class="button red save" href="${p.pdf}" download="${fileName(p)}" aria-label="${t('Lejupielādēt PDF','Download PDF')}: ${p.description}" title="${t('Lejupielādēt PDF','Download PDF')}">${icon('download',20)}</a>`:''}</div>
  ${embed?'':`<a class="button subtle" href="#calendar/${p.key}" aria-label="${t('Pievienot kalendāram','Add to calendar')}: ${p.description}">${icon('calendar',19)}${t('Pievienot kalendāram','Add to calendar')}</a>`}
- ${pdf?'':`<p class="pdf-soon">${t('PDF būs pieejams drīz','PDF available soon')}</p>`}</div>`;
+ ${pdf?'':`<p class="pdf-soon">${t('PDF būs pieejams drīzumā','PDF available soon')}</p>`}</div>`;
 }
 function stats(p) {
  const range=p.daysText+t(' dienas nedēļā',' days a week');
@@ -290,7 +290,7 @@ function planBar(p,mode){
  return `<header class="view-bar">
  <a class="icon-btn" href="${solo?marathonSite('plans'):found?'#finder':'#plans/'+p.d}" aria-label="${back}" title="${back}">${icon('left',18)}</a>
  <div class="view-title"><h1>${p.description}</h1><p>${p.total} ${t('nedēļas','weeks')}, ${date(p.from)} – ${date(race)}</p></div>
- ${pdf?`<nav class="view-tabs" aria-label="${t('Plāna skats','Plan view')}">${tab('table',t('Tabula','Table'))}${tab('pdf','PDF')}</nav>`:`<span class="pdf-soon">${t('PDF būs drīz','PDF coming soon')}</span>`}
+ ${pdf?`<nav class="view-tabs" aria-label="${t('Plāna skats','Plan view')}">${tab('table',t('Tabula','Table'))}${tab('pdf','PDF')}</nav>`:`<span class="pdf-soon">${t('PDF drīzumā','PDF coming soon')}</span>`}
  <a class="cal-link" href="#calendar/${p.key}" title="${t('Pievienot kalendāram','Add to calendar')}">${icon('calendar',19)}<span>${t('Pievienot kalendāram','Add to calendar')}</span></a>
  ${pdf?`<a class="button red" href="${p.pdf}" download="${fileName(p)}" aria-label="${t('Lejupielādēt PDF','Download PDF')}">${icon('download',18)}<span>${t('Lejupielādēt PDF','Download PDF')}</span></a>`:''}</header>`;
 }
@@ -308,7 +308,7 @@ function planSheet(p){
  <div class="wrap sheet"><table><caption class="sr">${p.description}</caption><colgroup><col class="week">${narrow.map(x=>`<col ${x?'class="narrow"':''}>`).join('')}</colgroup>
  <thead><tr><th scope="col">${t('Nedēļa','Week')}</th>${long.map((x,d)=>`<th scope="col">${narrow[d]?`<abbr title="${x}">${x.slice(0,t(5,3))}${t('.','')}</abbr>`:x}</th>`).join('')}</tr></thead>
  <tbody>${p.weeks.map((w,i)=>`<tr class="${i===now?'now':''}"><th scope="row"><b>${t((i+1)+'. nedēļa','Week '+(i+1))}</b><small>${date(p.from+i*7*day)} – ${date(p.from+(i*7+6)*day)}</small>${i===now?`<em>${t('Šonedēļ','This week')}</em>`:''}</th>${w.map((x,d)=>cell(x,i,d)).join('')}</tr>`).join('')}</tbody></table>
- <p class="rest-note">${t('Pārējās dienās atpūta.','All other days are rest days.')}${pdfReady.includes(p.d)?'':t(' Plāna PDF būs pieejams drīz.',' A PDF of the plan is coming soon.')}</p>
+ <p class="rest-note">${t('Pārējās dienās atpūta.','All other days are rest days.')}${pdfReady.includes(p.d)?'':t(' Plāna PDF būs pieejams drīzumā.',' A PDF of the plan is coming soon.')}</p>
  <div class="sheet-notes"><div>${glossary(p)}</div><div class="keep"><h2>${t('Ievēro!','Keep in mind!')}</h2><p>${t('Paātrinājumus vai tempa skrējienus nav ieteicams skriet tad, ja temperatūra ir zem nulles grādiem un ir slidens vai sasnidzis daudz sniega. Ja laika apstākļi nav piemēroti, tad paātrinājumus vai tempa treniņu aizvieto ar vieglu skrējienu.','It is not recommended to run accelerations or tempo runs if the temperature is below zero, if it is slippery, or if there is a lot of snow. If the weather is not appropriate, accelerations or tempo runs should be replaced with an easy run.')}</p></div></div></div></main>`;
 }
 // PDF viewer: draws the plan with PDF.js so it looks the same in every browser.
