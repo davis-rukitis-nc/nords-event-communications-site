@@ -47,6 +47,7 @@ html{scroll-padding-top:20px}
 .distance{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .distance button{height:70px;display:flex;align-items:baseline;justify-content:center;line-height:1;border:1.5px solid #dcd7d3;border-radius:11px;font-size:32px;font-weight:710;letter-spacing:-.022em;padding:17px 0 18px;transition:background .16s,border .16s}
 .distance span{font-size:.77em;letter-spacing:-.015em;margin-left:.23em}
+.distance small.before{margin:0 .45em 0 0}
 .distance small{margin-left:.7em;font-size:15px;font-weight:500;letter-spacing:-.02em;color:var(--soft)}
 .distance button[aria-pressed=true],.red{background:var(--red);border-color:var(--red);color:white}
 .distance button[aria-pressed=true] small{color:white}

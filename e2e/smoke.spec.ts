@@ -126,6 +126,17 @@ test.describe("Training plans", () => {
     }
   })
 
+  test("a plan opens in the same tab and in the same language", async ({ page, context }) => {
+    for (const [lang, title] of [["en", "Marathon, intermediate"], ["lv", "Maratons, vidēja slodze"]]) {
+      await page.goto(`/rrm-training?lang=${lang}`)
+      await page.locator('[data-distance="42"]').click()
+      await page.locator(".card .open-plan .red").first().click()
+      await expect(page.locator(".view-bar h1")).toHaveText(title)
+      await expect(page).toHaveURL(new RegExp(`lang=${lang}`))
+      expect(context.pages()).toHaveLength(1)
+    }
+  })
+
   test("the page may be indexed, the embed may not", async ({ page, request }) => {
     const res = await page.goto("/rrm-training?lang=en")
     expect(res?.headers()["x-robots-tag"]).toBeUndefined()

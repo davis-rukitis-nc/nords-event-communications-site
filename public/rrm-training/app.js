@@ -8,7 +8,7 @@ let lang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'l
 let distance = 6, week = 0, rest = false, method = 'subscribe', provider = '';
 let finder = {answers:[],choice:null,pick:''};
 const t = (lv,en) => lang === 'lv' ? lv : en;
-const names = () => [t('Iesācējiem','Easy'),t('Vidēja slodze','Medium'),t('Augsta slodze','Advanced')];
+const names = () => [t('Iesācējiem','Easy'),t('Vidēja slodze','Intermediate'),t('Augsta slodze','Advanced')];
 const longName = d => ({6:'Elektrum 6 km',10:'10 km',21:t('Pusmaratons','Half marathon'),42:t('Maratons','Marathon')})[d];
 const thresholds = {6:['1–1,5','2–2,5'],10:['10–15','20–25'],21:['20–30','40–50'],42:['40–50','60–70']};
 const title = () => t('Elektrum enerģiskie treniņu plāni','Elektrum Energetic Training Plans');
@@ -82,7 +82,7 @@ function plan(key) {
  const days=weeks.map(w=>w.filter(Boolean).length), max=Math.max(...days), min=Math.min(...days);
  const daysText=min===max?max:min+'–'+max;
  const total=weeks.length, from = race-(total*7-1)*day;
- const label=names()[n], short=d>10?longName(d):d+' km', count=weeks.flat().filter(Boolean).length;
+ const label=names()[n], short=longName(d), count=weeks.flat().filter(Boolean).length;
  return {key,d,n,label,weeks,total,from,min,max,count,daysText,rhythm:typicalWeek(weeks), description:short+(lang==='lv'&&!n?' ':', ')+label.toLowerCase(), pdf:'assets/plans/'+key+'-'+lang+'.pdf'};
 }
 function difficulty(n){
@@ -97,7 +97,7 @@ function commitment(p){
 const fileName = p => 'Elektrum-'+p.key+'-'+lang+'.pdf';
 function actions(p){
  const pdf=pdfReady.includes(p.d);
- return `<div class="plan-actions"><div class="open-plan ${pdf?'':'no-pdf'}"><a class="button red" href="${embed?'?lang='+lang+'&solo':''}#view/${p.key}" target="_blank" rel="noopener" aria-label="${t('Atvērt plānu','Open plan')}: ${p.description} (${t('jaunā cilnē','new tab')})">${t('Atvērt plānu','Open plan')}</a>
+ return `<div class="plan-actions"><div class="open-plan ${pdf?'':'no-pdf'}"><a class="button red" href="${embed?'?lang='+lang+'&solo':''}#view/${p.key}" ${embed?'target="_top"':''} aria-label="${t('Atvērt plānu','Open plan')}: ${p.description}">${t('Atvērt plānu','Open plan')}</a>
  ${pdf?`<a class="button red save" href="${p.pdf}" download="${fileName(p)}" aria-label="${t('Lejupielādēt PDF','Download PDF')}: ${p.description}" title="${t('Lejupielādēt PDF','Download PDF')}">${icon('download',20)}</a>`:''}</div>
  ${embed?'':`<a class="button subtle" href="#calendar/${p.key}" aria-label="${t('Pievienot kalendāram','Add to calendar')}: ${p.description}">${icon('calendar',19)}${t('Pievienot kalendāram','Add to calendar')}</a>`}
  ${pdf?'':`<p class="pdf-soon">${t('PDF būs pieejams drīz','PDF available soon')}</p>`}</div>`;
@@ -116,7 +116,7 @@ function catalogue(){
  const coach=distance<=10?'Anita Siliņa':'Jeļena Prokopčuka';
  return `<section class="catalogue wrap" id="plans" aria-labelledby="choose">
  <div class="plans-top"><h2 id="choose">${choose()}</h2></div>
- <div class="distance" role="group" aria-label="${choose()}">${distances.map(d=>`<button type="button" aria-pressed="${d===distance}" data-distance="${d}">${d}<span> km</span>${d>10?`<small>${longName(d)}</small>`:''}</button>`).join('')}</div>
+ <div class="distance" role="group" aria-label="${choose()}">${distances.map(d=>`<button type="button" aria-pressed="${d===distance}" data-distance="${d}">${d===6?'<small class="before">Elektrum</small>':''}${d}<span> km</span>${d>10?`<small>${longName(d)}</small>`:''}</button>`).join('')}</div>
  <div class="plan-list" aria-live="polite"><div class="metadata"><span>${distance===6?t('Elektrum 6 km (5,7 km)','Elektrum 6 km (5.7 km)'):longName(distance)}</span>${t('Trenere','Coach')} ${coach}</div>
  <div class="cards ${distance>10?'pair':''}">${levels.map(l=>distance+'-'+l).filter(id).map(k=>card(plan(k))).join('')}</div></div></section>`;
 }
@@ -153,10 +153,10 @@ function volumeAnswers(d){
 }
 function question(a){
  const d=distances[a[0]];
- if(!a.length)return {title:t('Kurai distancei gatavojies?','Which distance are you training for?'),values:distances.map(x=>x+' km')};
+ if(!a.length)return {title:t('Kurai distancei gatavojies?','Which distance are you training for?'),values:distances.map(x=>x===6?longName(x):x+' km')};
  if(a.length===1)return {title:d===6?t('Cik ilgi nedēļā parasti skrien?','How long do you run each week?'):t('Cik kilometru nedēļā parasti noskrien?','How far do you run each week?'),values:volumeAnswers(d)};
  const all=plansFor(d), low=Math.min(...all.map(p=>p.min)), high=Math.max(...all.map(p=>p.max)), walks=all.some(p=>p.rhythm.includes('walk'));
- const name=d>10?t({21:'Pusmaratona',42:'Maratona'}[d],longName(d)):d+' km';
+ const name=t({21:'Pusmaratona',42:'Maratona'}[d]||longName(d),longName(d));
  return {title:t('Cik dienas nedēļā vari trenēties?','How many days a week can you train?'),values:['1–2','3','4','5','6','7'],
   hint:t(name+' plāniem vajag '+low+'–'+high+' dienas nedēļā'+(walks?', ieskaitot pastaigas.':'.'),name+' plans use '+low+'–'+high+' days a week'+(walks?', walks included.':'.'))};
 }
@@ -274,7 +274,7 @@ function calendar(key) {
  return `<main class="calendar-page"><div class="wrap"><a class="inline back" href="${solo?'#view/'+key:'#plans/'+p.d}">${icon('left',18)} ${solo?t('Atpakaļ pie plāna','Back to the plan'):t('Atpakaļ pie plāniem','Back to plans')}</a>
  <div class="cal-intro"><div><h1>${p.description}</h1>
  <p><span>${date(p.from)} – ${date(race)} ${year}</span><span>${p.weeks.length} ${t('nedēļas','weeks')}</span><span>${p.daysText} ${t('dienas nedēļā','days a week')}</span></p></div>
- ${solo?'':`<a class="inline" href="#view/${key}" target="_blank" rel="noopener">${t('Atvērt plānu','Open plan')} ${icon('right',16)}</a>`}</div>
+ ${solo?'':`<a class="inline" href="#view/${key}">${t('Atvērt plānu','Open plan')} ${icon('right',16)}</a>`}</div>
  <div class="cal-grid">${calendarSettings(p)}${weekView(p)}</div></div></main>`;
 }
 // Today as a UTC date, and which week of the plan it falls in (negative before the start).
@@ -283,9 +283,11 @@ const weekNow = p => Math.floor((today()-p.from)/(7*day));
 // The whole plan as a table.
 // Top bar of a plan. With a PDF there, it switches between the table and the PDF.
 function planBar(p,mode){
+ // Opened from a finder result, the arrow leads back to that result.
+ const found=finder.answers.length===3, back=found&&!solo?t('Atpakaļ','Back'):t('Visi plāni','All plans');
  const pdf=pdfReady.includes(p.d), tab=(m,x)=>`<a href="#view/${p.key}/${m}" ${mode===m?'aria-current="page"':''}>${x}</a>`;
  return `<header class="view-bar">
- <a class="icon-btn" href="${solo?marathonSite('plans'):'#plans/'+p.d}" aria-label="${t('Visi plāni','All plans')}" title="${t('Visi plāni','All plans')}">${icon('left',18)}</a>
+ <a class="icon-btn" href="${solo?marathonSite('plans'):found?'#finder':'#plans/'+p.d}" aria-label="${back}" title="${back}">${icon('left',18)}</a>
  <div class="view-title"><h1>${p.description}</h1><p>${p.total} ${t('nedēļas','weeks')}, ${date(p.from)} – ${date(race)}</p></div>
  ${pdf?`<nav class="view-tabs" aria-label="${t('Plāna skats','Plan view')}">${tab('table',t('Tabula','Table'))}${tab('pdf','PDF')}</nav>`:`<span class="pdf-soon">${t('PDF būs drīz','PDF coming soon')}</span>`}
  <a class="cal-link" href="#calendar/${p.key}" title="${t('Pievienot kalendāram','Add to calendar')}">${icon('calendar',19)}<span>${t('Pievienot kalendāram','Add to calendar')}</span></a>
@@ -308,7 +310,7 @@ function planSheet(p){
  <p class="rest-note">${t('Pārējās dienās atpūta.','All other days are rest days.')}${pdfReady.includes(p.d)?'':t(' Plāna PDF būs pieejams drīz.',' A PDF of the plan is coming soon.')}</p>
  <div class="sheet-notes"><div>${glossary(p)}</div><div class="keep"><h2>${t('Ievēro!','Keep in mind!')}</h2><p>${t('Paātrinājumus vai tempa skrējienus nav ieteicams skriet tad, ja temperatūra ir zem nulles grādiem un ir slidens vai sasnidzis daudz sniega. Ja laika apstākļi nav piemēroti, tad paātrinājumus vai tempa treniņu aizvieto ar vieglu skrējienu.','It is not recommended to run accelerations or tempo runs if the temperature is below zero, if it is slippery, or if there is a lot of snow. If the weather is not appropriate, accelerations or tempo runs should be replaced with an easy run.')}</p></div></div></div></main>`;
 }
-// PDF viewer: draws the plan with PDF.js so it looks the same in every browser. Opens in its own tab.
+// PDF viewer: draws the plan with PDF.js so it looks the same in every browser.
 let zoom=1, drawing=0;
 function viewer(p){
  return `<main class="viewer">${planBar(p,'pdf')}
@@ -321,7 +323,7 @@ async function showPdf(p){
  try{
   const lib=await import('./assets/pdfjs/pdf.min.js');
   lib.GlobalWorkerOptions.workerSrc=new URL('assets/pdfjs/pdf.worker.min.js',document.baseURI).href;
-  const doc=await lib.getDocument({url:new URL(p.pdf,document.baseURI).href}).promise, sheets=[];
+  const task=lib.getDocument({url:new URL(p.pdf,document.baseURI).href}), doc=await task.promise, sheets=[];
   for(let n=1;n<=doc.numPages;n++){
    const page=await doc.getPage(n), size=page.getViewport({scale:1}), viewport=page.getViewport({scale:3400/Math.max(size.width,size.height)});
    const canvas=document.createElement('canvas');
@@ -330,6 +332,7 @@ async function showPdf(p){
    await page.render({canvas,viewport}).promise;
    sheets.push(canvas);
   }
+  task.destroy();
   if(turn!==drawing)return;
   pages.replaceChildren(...sheets);fitPages();panAndZoom(stage);
   // On a phone the whole page is too small to read, so start at full height, from the left edge.
@@ -368,13 +371,12 @@ function panAndZoom(stage){
   zoomTo(pinch.zoom*gap(e)/pinch.gap,(e.touches[0].clientX+e.touches[1].clientX)/2,(e.touches[0].clientY+e.touches[1].clientY)/2);
  },{passive:false});
  stage.addEventListener('wheel',e=>{if(e.ctrlKey){e.preventDefault();zoomTo(zoom*Math.exp(-e.deltaY/200),e.clientX,e.clientY)}},{passive:false});
- stage.addEventListener('pointerdown',e=>{moved=false;if(e.pointerType==='mouse'&&e.button===0)drag={x:e.clientX,y:e.clientY,left:stage.scrollLeft,top:stage.scrollTop}});
+ stage.addEventListener('pointerdown',e=>{moved=false;if(e.pointerType!=='mouse'||e.button!==0)return;drag={x:e.clientX,y:e.clientY,left:stage.scrollLeft,top:stage.scrollTop};addEventListener('pointerup',()=>{drag=null},{once:true})});
  stage.addEventListener('pointermove',e=>{
   if(!drag)return;
   if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)>4)moved=true;
   if(moved){stage.scrollLeft=drag.left-e.clientX+drag.x;stage.scrollTop=drag.top-e.clientY+drag.y}
  });
- addEventListener('pointerup',()=>{drag=null});
  stage.addEventListener('click',e=>{if(!moved&&e.target.tagName==='CANVAS')zoomTo(zoom>1.05?1:innerWidth>720?2:2.8,e.clientX,e.clientY)});
 }
 addEventListener('resize',fitPages);
@@ -390,6 +392,8 @@ function display(move=true){
  // A phone starts with the table, a larger screen with the PDF, unless the address says which.
  const asPdf=view&&pdfReady.includes(plan(slug).d)&&(mode==='pdf'||mode!=='table'&&innerWidth>720);
  document.documentElement.lang=lang;
+ // "#view/..." links resolve against <base>, not the address bar, so it carries the language and "solo".
+ document.querySelector('base').href='/rrm-training/?lang='+lang+(solo?'&solo':'');
  if(cal&&move)week=Math.min(Math.max(weekNow(plan(slug)),0),plan(slug).total-1);
  document.title=(view||cal?plan(slug).description:find?finderName():title())+' | '+t('Rimi Rīgas maratons','Rimi Riga Marathon');
  if(embed){app.innerHTML=`<main>${finderView()}</main>`;return}
@@ -409,9 +413,14 @@ function respond(focus) {
  }
  if(focus)app.querySelector(focus)?.focus({preventScroll:true});
 }
+let at=getRoute()[0];
 function navigate(){
+ const from=at, planPage=x=>x==='view'||x==='calendar';
+ at=getRoute()[0];
  week=0;rest=false;method='subscribe';provider='';
- finder={answers:[],choice:null,pick:''};display();
+ // The finder keeps its answers while a plan is open, so going back shows the result again.
+ if(!planPage(at)&&!planPage(from)||at==='plans')finder={answers:[],choice:null,pick:''};
+ display();
 }
 // Bring the finder back into view only when the runner has scrolled past its top.
 function showFinder(){
@@ -423,12 +432,16 @@ function go(hash){
  else location.hash=hash;
 }
 window.addEventListener('hashchange',navigate);
+// Puts the chosen distance in the address, so going back or reloading shows the same plans.
+function rememberDistance(){
+ const url=new URL(location.href);url.hash='plans/'+distance;history.replaceState(null,'',url);
+}
 document.addEventListener('click',e=>{
  const target=e.target.closest('button,a');
  if(!target)return;
  if(target.tagName==='A'){
-  if(target.target==='_blank')return;
-  if(target.hash && !e.metaKey && !e.ctrlKey && !e.shiftKey){e.preventDefault(); go(target.hash)}
+  if(target.target)return;
+  if(target.hash && !e.metaKey && !e.ctrlKey && !e.shiftKey){e.preventDefault();if(target.closest('.catalogue'))rememberDistance();go(target.hash)}
   return;
  }
  const data=target.dataset,action=data.action;
@@ -443,7 +456,7 @@ document.addEventListener('click',e=>{
  }
  if(data.distance){
   distance=+data.distance;
-  history.replaceState(null,'','#plans/'+distance);
+  rememberDistance();
   const old=app.querySelector('.catalogue').getBoundingClientRect().top;
   app.querySelector('.catalogue').outerHTML=catalogue();
   app.querySelector('[data-distance="'+distance+'"]').focus({preventScroll:true});

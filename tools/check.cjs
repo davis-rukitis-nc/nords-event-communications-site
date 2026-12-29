@@ -49,10 +49,23 @@ const base = (process.argv[2] || 'http://localhost:8787/rrm-training/').replace(
     'visit on a computer': async () => {
       const page = await open(1280, '?lang=lv');
       await page.click('.find-cta .button'); await answer(page, [2, 0, 0]); await page.click('[data-pick]'); await page.click('.match-links a'); await page.waitForSelector('.catalogue');
-      const [plan] = await Promise.all([page.context().waitForEvent('page'), page.click('.open-plan .red')]);
-      await plan.waitForSelector('.view-pages canvas'); await plan.click('.view-tabs a:first-child'); await plan.waitForSelector('.sheet table'); await plan.click('.cal-link'); await plan.waitForSelector('.settings');
-      await plan.click('[data-method=file]'); const [file] = await Promise.all([plan.waitForEvent('download'), plan.click('.settings>.button')]);
+      await page.click('.open-plan .red');
+      await page.waitForSelector('.view-pages canvas'); await page.click('.view-tabs a:first-child'); await page.waitForSelector('.sheet table'); await page.click('.cal-link'); await page.waitForSelector('.settings');
+      await page.click('[data-method=file]'); const [file] = await Promise.all([page.waitForEvent('download'), page.click('.settings>.button')]);
       if (!/BEGIN:VEVENT/.test(fs.readFileSync(await file.path(), 'utf8'))) problems.push('calendar download is empty');
+    },
+    'plans open in the same tab and language, and the finder keeps its answers': async () => {
+      for (const l of ['lv', 'en']) {
+        const page = await open(1280, '?lang=' + l), tabs = () => page.context().pages().length;
+        const opened = async from => { await page.waitForSelector('.view-bar'); const now = await page.evaluate(() => document.documentElement.lang); if (now !== l || !page.url().includes('lang=' + l) || tabs() > 1) problems.push(`plan from ${from}: wanted ${l} in the same tab, got ${now} in ${tabs()} tab(s), ${page.url()}`); };
+        await page.click('[data-distance="42"]'); if (!page.url().includes('lang=' + l)) problems.push('choosing a distance drops the language: ' + page.url());
+        const links = await page.$$eval('a[href^="#"]', all => all.map(a => a.href)); for (const x of links) if (!x.includes('lang=' + l)) problems.push(`link loses the language in a new tab: ${x}`);
+        await page.click('.card .open-plan .red'); await opened('the list'); await page.click('.view-bar .icon-btn'); await page.waitForSelector('.catalogue');
+        await page.click('.find-cta .button'); await answer(page, [3, 2, 2]); await page.click('.open-plan .red'); await opened('the finder');
+        await page.click('.view-bar .icon-btn'); await page.waitForSelector('.matched');
+        await page.click('.open-plan .red'); await opened('the finder again'); await page.goBack(); await page.waitForSelector('.matched');
+        await page.goto('about:blank'); await page.goto(`${base}?lang=${l}#calendar/42-medium`); await page.click('.cal-intro .inline'); await opened('the calendar page');
+      }
     },
     'visit on a phone, coming from the marathon site': async () => {
       const page = await open(390, '?lang=en&solo#view/42-medium');
@@ -61,8 +74,8 @@ const base = (process.argv[2] || 'http://localhost:8787/rrm-training/').replace(
     },
     'embed': async () => {
       const page = await open(789, 'embed/?lang=lv', 640); await answer(page, [3, 2, 2]);
-      const [plan] = await Promise.all([page.context().waitForEvent('page'), page.click('.open-plan .red')]);
-      await plan.waitForSelector('.sheet table,.view-pages canvas'); if (!plan.url().includes('solo')) problems.push('embed opens ' + plan.url());
+      const target = await page.getAttribute('.open-plan .red', 'target'); if (target !== '_top') problems.push('embed opens plans in ' + target);
+      await page.click('.open-plan .red'); await page.waitForSelector('.sheet table,.view-pages canvas'); if (!page.url().includes('solo')) problems.push('embed opens ' + page.url());
       const head = (await page.request.get(base + 'embed/')).headers(), csp = head['content-security-policy'] || '';
       log.push('embed allowed on: ' + ((csp.match(/frame-ancestors ([^;]*)/) || [])[1] || 'ANY SITE (no frame-ancestors header)'));
     },
