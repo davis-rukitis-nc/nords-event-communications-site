@@ -56,7 +56,7 @@ const base = (process.argv[2] || 'http://localhost:8787/rrm-training/').replace(
     },
     'plans open in the same tab and language, and the finder keeps its answers': async () => {
       for (const l of ['lv', 'en']) {
-        const page = await open(1280, '?lang=' + l), tabs = () => page.context().pages().length;
+        const page = await open(1280, '?lang=' + l, 700), tabs = () => page.context().pages().length;
         const opened = async from => { await page.waitForSelector('.view-bar'); const now = await page.evaluate(() => document.documentElement.lang); if (now !== l || !page.url().includes('lang=' + l) || tabs() > 1) problems.push(`plan from ${from}: wanted ${l} in the same tab, got ${now} in ${tabs()} tab(s), ${page.url()}`); };
         await page.click('[data-distance="42"]'); if (!page.url().includes('lang=' + l)) problems.push('choosing a distance drops the language: ' + page.url());
         const links = await page.$$eval('a[href^="#"]', all => all.map(a => a.href)); for (const x of links) if (!x.includes('lang=' + l)) problems.push(`link loses the language in a new tab: ${x}`);
@@ -64,6 +64,8 @@ const base = (process.argv[2] || 'http://localhost:8787/rrm-training/').replace(
         await page.click('.find-cta .button'); await answer(page, [3, 2, 2]); await page.click('.open-plan .red'); await opened('the finder');
         await page.click('.view-bar .icon-btn'); await page.waitForSelector('.matched');
         await page.click('.open-plan .red'); await opened('the finder again'); await page.goBack(); await page.waitForSelector('.matched');
+        await page.goto('about:blank'); await page.goto(`${base}?lang=${l}#finder`, {waitUntil: 'networkidle'}); await page.waitForTimeout(300);
+        const down = await page.evaluate(() => scrollY); if (down) problems.push(`finder opens ${down}px down the page`);
         await page.goto('about:blank'); await page.goto(`${base}?lang=${l}#calendar/42-medium`); await page.click('.cal-intro .inline'); await opened('the calendar page');
       }
     },

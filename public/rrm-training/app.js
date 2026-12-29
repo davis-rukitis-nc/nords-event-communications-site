@@ -136,8 +136,9 @@ function more(){
  <dl class="facts"><div><dt>${t('Vieta','Where')}</dt><dd>Mežaparks</dd></div><div><dt>${t('Laiks','When')}</dt><dd>${t('Svētdienās plkst. 10.00','Sundays at 10 am')}</dd></div><div><dt>${t('Ilgums','Duration')}</dt><dd>${t('Aptuveni viena stunda','About one hour')}</dd></div><div><dt>${t('Iesācējiem','Beginners')}</dt><dd>${t('Pieejama iesācēju grupa','Beginner group available')}</dd></div></dl></div>
  <img src="assets/group.jpg" loading="lazy" alt="${t('Skrējēji Mežaparkā','Runners in Mežaparks')}"></section>`;
 }
+// The marathon logo is already in the header, and on short pages both would be on one screen.
 function footer(){
- return `<footer><div class="wrap"><a href="#top"><img src="assets/brand/rrm-white.svg" alt="Rimi Riga Marathon"></a><img src="assets/brand/elektrum-white.svg" alt="Elektrum"></div></footer>`;
+ return `<footer><div class="wrap"><a href="https://rimirigamarathon.com/${lang}/">rimirigamarathon.com</a><img src="assets/brand/elektrum-white.svg" alt="Elektrum"></div></footer>`;
 }
 // What each finder answer and each plan stands for. Hours a week for 6 km, km a week for the rest.
 const volume = {6:[0,0,1,2],10:[0,0,10,20],21:[0,10,20,40],42:[0,20,40,60]};
@@ -507,4 +508,5 @@ document.addEventListener('keydown',e=>{
 });
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 display();
-document.fonts.ready.then(()=>{if(location.hash)jump(getRoute()[0])});
+// The finder page starts at its top, also when it is opened straight from the marathon site.
+document.fonts.ready.then(()=>{const [route]=getRoute();if(location.hash)jump(route==='finder'?'top':route)});
