@@ -31,7 +31,7 @@ DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Riga:20270228T100000
 DTEND;TZID=Europe/Riga:20270228T110000
 RRULE:FREQ=WEEKLY;WKST=MO;UNTIL=20270515T205959Z;BYDAY=SU
-SUMMARY:Elektrum Energetic Training Session in Mežaparks
+SUMMARY:Elektrum Energetic Training Sessions
 LOCATION:Mežaparks\, square by the entrance next to Riga Zoo
 DESCRIPTION:Free group session\, about one hour. Beginners are welcome.\n\
  nhttps://rimirigamarathon.com/en/elektrum-energetic-training-sessions/

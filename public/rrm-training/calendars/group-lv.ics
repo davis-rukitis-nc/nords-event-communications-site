@@ -31,11 +31,11 @@ DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Riga:20270228T100000
 DTEND;TZID=Europe/Riga:20270228T110000
 RRULE:FREQ=WEEKLY;WKST=MO;UNTIL=20270515T205959Z;BYDAY=SU
-SUMMARY:Elektrum enerģiskais koptreniņš Mežaparkā
+SUMMARY:Elektrum enerģiskie treniņi
 LOCATION:Mežaparks\, laukums pie ieejas blakus Rīgas Zoodārzam
-DESCRIPTION:Bezmaksas koptreniņš\, aptuveni viena stunda. Gaidīti arī 
- iesācēji.\n\nhttps://rimirigamarathon.com/lv/elektrum-energiskie-trenin
- i/
+DESCRIPTION:Bezmaksas skriešanas treniņš\, aptuveni viena stunda. Gaid
+ īti arī iesācēji.\n\nhttps://rimirigamarathon.com/lv/elektrum-energis
+ kie-trenini/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

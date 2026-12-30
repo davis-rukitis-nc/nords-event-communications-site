@@ -58,8 +58,8 @@ let files = 0;
 for (const key in window.SCHEDULES) for (const lang of ['lv', 'en']) for (const rest of [false, true]) { calendar(key, lang, rest); files++; }
 // The free Sunday group runs in Mežaparks, linked from the marathon website. A cancelled Sunday goes in `cancelled`, e.g. '20270328'.
 const group = {first: '20270228', until: '20270515T205959Z', cancelled: [], text: {
-  lv: {name: 'Elektrum enerģiskie treniņi', title: 'Elektrum enerģiskais koptreniņš Mežaparkā', place: 'Mežaparks, laukums pie ieejas blakus Rīgas Zoodārzam', about: 'Bezmaksas koptreniņš, aptuveni viena stunda. Gaidīti arī iesācēji.', page: 'https://rimirigamarathon.com/lv/elektrum-energiskie-trenini/'},
-  en: {name: 'Elektrum Energetic Training Sessions', title: 'Elektrum Energetic Training Session in Mežaparks', place: 'Mežaparks, square by the entrance next to Riga Zoo', about: 'Free group session, about one hour. Beginners are welcome.', page: 'https://rimirigamarathon.com/en/elektrum-energetic-training-sessions/'}
+  lv: {name: 'Elektrum enerģiskie treniņi', title: 'Elektrum enerģiskie treniņi', place: 'Mežaparks, laukums pie ieejas blakus Rīgas Zoodārzam', about: 'Bezmaksas skriešanas treniņš, aptuveni viena stunda. Gaidīti arī iesācēji.', page: 'https://rimirigamarathon.com/lv/elektrum-energiskie-trenini/'},
+  en: {name: 'Elektrum Energetic Training Sessions', title: 'Elektrum Energetic Training Sessions', place: 'Mežaparks, square by the entrance next to Riga Zoo', about: 'Free group session, about one hour. Beginners are welcome.', page: 'https://rimirigamarathon.com/en/elektrum-energetic-training-sessions/'}
 }};
 const zone = ['BEGIN:VTIMEZONE', 'TZID:Europe/Riga', 'BEGIN:DAYLIGHT', 'TZOFFSETFROM:+0200', 'TZOFFSETTO:+0300', 'TZNAME:EEST', 'DTSTART:19700329T030000', 'RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU', 'END:DAYLIGHT',
   'BEGIN:STANDARD', 'TZOFFSETFROM:+0300', 'TZOFFSETTO:+0200', 'TZNAME:EET', 'DTSTART:19701025T040000', 'RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU', 'END:STANDARD', 'END:VTIMEZONE'];
