@@ -56,4 +56,20 @@ function calendar(key, lang, withRest) {
 fs.mkdirSync(out, {recursive: true});
 let files = 0;
 for (const key in window.SCHEDULES) for (const lang of ['lv', 'en']) for (const rest of [false, true]) { calendar(key, lang, rest); files++; }
+// The free Sunday group runs in Mežaparks, linked from the marathon website. A cancelled Sunday goes in `cancelled`, e.g. '20270328'.
+const group = {first: '20270228', until: '20270515T205959Z', cancelled: [], text: {
+  lv: {name: 'Elektrum enerģiskie treniņi', title: 'Elektrum enerģiskais koptreniņš Mežaparkā', place: 'Mežaparks, laukums pie ieejas blakus Rīgas Zoodārzam', about: 'Bezmaksas koptreniņš, aptuveni viena stunda. Gaidīti arī iesācēji.', page: 'https://rimirigamarathon.com/lv/elektrum-energiskie-trenini/'},
+  en: {name: 'Elektrum Energetic Training Sessions', title: 'Elektrum Energetic Training Session in Mežaparks', place: 'Mežaparks, square by the entrance next to Riga Zoo', about: 'Free group session, about one hour. Beginners are welcome.', page: 'https://rimirigamarathon.com/en/elektrum-energetic-training-sessions/'}
+}};
+const zone = ['BEGIN:VTIMEZONE', 'TZID:Europe/Riga', 'BEGIN:DAYLIGHT', 'TZOFFSETFROM:+0200', 'TZOFFSETTO:+0300', 'TZNAME:EEST', 'DTSTART:19700329T030000', 'RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU', 'END:DAYLIGHT',
+  'BEGIN:STANDARD', 'TZOFFSETFROM:+0300', 'TZOFFSETTO:+0200', 'TZNAME:EET', 'DTSTART:19701025T040000', 'RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU', 'END:STANDARD', 'END:VTIMEZONE'];
+for (const lang of ['lv', 'en']) {
+  const g = group.text[lang], at = (day, time) => `;TZID=Europe/Riga:${day}T${time}00`;
+  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', `PRODID:-//Rimi Riga Marathon//Elektrum group training 2027//${lang.toUpperCase()}`, 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'NAME:' + escape(g.name), 'X-WR-CALNAME:' + escape(g.name),
+    'X-WR-TIMEZONE:Europe/Riga', 'REFRESH-INTERVAL;VALUE=DURATION:P1D', 'X-PUBLISHED-TTL:P1D', ...zone, 'BEGIN:VEVENT', `UID:2027-group-training-${lang}@elektrum-plans.rimirigamarathon`, 'DTSTAMP:20261230T000000Z',
+    'DTSTART' + at(group.first, '1000'), 'DTEND' + at(group.first, '1100'), `RRULE:FREQ=WEEKLY;WKST=MO;UNTIL=${group.until};BYDAY=SU`, ...group.cancelled.map(day => 'EXDATE' + at(day, '1000')),
+    'SUMMARY:' + escape(g.title), 'LOCATION:' + escape(g.place), 'DESCRIPTION:' + escape(g.about + '\n\n' + g.page), 'TRANSP:TRANSPARENT', 'END:VEVENT', 'END:VCALENDAR'];
+  fs.writeFileSync(`${out}group-${lang}.ics`, lines.map(fold).join('\r\n') + '\r\n');
+  files++;
+}
 console.log(files + ' calendars');

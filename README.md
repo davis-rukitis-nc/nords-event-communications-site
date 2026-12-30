@@ -103,7 +103,8 @@ public/                  static assets (hero video, partner SVGs, legacy images)
 - After changing `app.js`, `styles.css` or `schedules.js`, raise its `?v=` in `index.html` and `embed/index.html`.
 - `node tools/check.cjs <address>/rrm-training/` checks everything in a browser. Run it before every release.
 - `node tools/make-wordpress.cjs <folder>` makes the blocks to paste into rimirigamarathon.com.
-- `node tools/make-wordpress-page.cjs <folder>` makes the shorter version of that page as one block per language: finder, distances, group runs, tips.
+- `node tools/make-wordpress-page.cjs <folder>` makes two whole pages for that site, one block per language: the training plans and the group runs.
+- The Sunday group runs are in `calendars/group-lv.ics` and `group-en.ics`. Dates and cancelled Sundays are in `tools/make-calendars.cjs`.
 
 ## Hero video
 
