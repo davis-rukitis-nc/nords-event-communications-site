@@ -101,6 +101,7 @@ public/                  static assets (hero video, partner SVGs, legacy images)
 - Sessions are in `assets/schedules.js`. After a change run `node tools/make-calendars.cjs`. People subscribe to the files in `calendars/`, so never rename or remove them before 16 May 2027.
 - The 6 and 10 km PDFs are still to come: add them to `assets/plans/` (`6-easy-lv.pdf` and so on), then add `6` and `10` to `pdfReady` in `app.js`.
 - After changing `app.js`, `styles.css` or `schedules.js`, raise its `?v=` in `index.html` and `embed/index.html`.
+- Numbers for Elektrum: Vercel → Web Analytics. Page views, plus the events Finder started, Finder result, Plan opened, PDF downloaded and Calendar added. Anonymous, no cookies, at most two details per event.
 - `node tools/check.cjs <address>/rrm-training/` checks everything in a browser. Run it before every release.
 - `node tools/make-wordpress.cjs <folder>` makes the blocks to paste into rimirigamarathon.com.
 - `node tools/make-wordpress-page.cjs <folder>` makes two whole pages for that site, one block per language: the training plans and the group runs.

@@ -94,6 +94,24 @@ const base = (process.argv[2] || 'http://localhost:8787/rrm-training/').replace(
       const head = (await page.request.get(base + 'embed/')).headers(), csp = head['content-security-policy'] || '';
       log.push('embed allowed on: ' + ((csp.match(/frame-ancestors ([^;]*)/) || [])[1] || 'ANY SITE (no frame-ancestors header)'));
     },
+    'counting: only on the live address, two details at most, nothing personal': async () => {
+      // Shows this copy under the live address and catches what would be sent, so the real numbers stay clean.
+      const quiet = await open(1280, '?lang=lv'); if (await quiet.evaluate(() => 'va' in window)) { if (!base.includes('//www.necom.lv/')) problems.push('counting is on outside the live address'); }
+      const context = await browser.newContext({viewport: {width: 1280, height: 850}}), page = await context.newPage(); page.setDefaultTimeout(15000);
+      await context.route('https://www.necom.lv/**', async route => {
+        const url = new URL(route.request().url()); if (url.pathname.startsWith('/_vercel/')) return route.fulfill({contentType: 'text/javascript', body: ''});
+        const answer = await context.request.get(new URL(base).origin + url.pathname + url.search); return route.fulfill({status: answer.status(), headers: {'content-type': answer.headers()['content-type'] || ''}, body: await answer.body()});
+      });
+      const sent = async () => page.evaluate(() => (window.vaq || []).map(x => x[1]));
+      await page.goto('https://www.necom.lv/rrm-training?lang=lv#finder'); await answer(page, [3, 1, 1]); await page.click('.open-plan .red'); await page.waitForSelector('.view-bar'); await page.click('.view-tabs a:first-child'); await page.waitForSelector('.sheet table');
+      await page.click('.cal-link'); await page.waitForSelector('.settings'); await page.click('[data-method=file]'); const [file] = await Promise.all([page.waitForEvent('download'), page.click('.settings>.button')]); await file.cancel();
+      const events = await sent(), want = ['Finder started {"distance":"42 km"}', 'Finder result {"answers":"42 km, 20–40 km, 3 days","plan":"42-medium-lv"}', 'Plan opened {"plan":"42-medium-lv","from":"app"}', 'Calendar added {"plan":"42-medium-lv","to":"File"}'];
+      const got = events.map(e => e.name + ' ' + JSON.stringify(e.data));
+      if (got.join('|') !== want.join('|')) problems.push('counts are off: ' + got.join(' | '));
+      if (events.some(e => Object.keys(e.data).length > 2)) problems.push('an event has more than two details');
+      if ((await context.cookies()).length || await page.evaluate(() => localStorage.length + sessionStorage.length)) problems.push('something is stored in the browser');
+      log.push('counted: ' + got.join(' | ')); await context.close();
+    },
     'the longest result fits the frame on the marathon site': async () => {
       // Sizes of the iframe there on phones from 320 to 390 px and on a computer.
       for (const [w, h] of [[280, 730], [335, 730], [350, 730], [788, 640]]) for (const l of ['lv', 'en']) for (const v of [0, 1]) {

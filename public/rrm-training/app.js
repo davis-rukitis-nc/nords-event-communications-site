@@ -1,5 +1,13 @@
 'use strict';
 // Elektrum Energetic Training Plans: plan list, finder, calendar view and PDF viewer. No personal data is stored or sent.
+// Anonymous counts for the report to Elektrum: Vercel Web Analytics, without cookies, on the live site only.
+// At most two details per event, always in English: what was chosen, never who chose it.
+const counting = location.hostname==='www.necom.lv';
+if(counting){
+ window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};
+ const script=document.createElement('script');script.src='/_vercel/insights/script.js';script.defer=true;document.head.append(script);
+}
+const count = (name,data) => {if(counting)window.va('event',{name,data})};
 const app = document.querySelector('#app');
 const distances = [6, 10, 21, 42];
 const levels = ['easy','medium','advanced'];
@@ -420,8 +428,22 @@ function respond(focus) {
  }
  if(focus)app.querySelector(focus)?.focus({preventScroll:true});
 }
+// The three answers in English, whatever language the visitor uses.
+function answersInEnglish(a){
+ const was=lang;lang='en';
+ const text=[distances[a[0]]+' km',volumeAnswers(distances[a[0]])[a[1]],['1–2','3','4','5','6','7'][a[2]]+' days'].join(', ');
+ lang=was;return text;
+}
+// Counts a plan once when it is opened, not again when switching between the table and the PDF.
+let counted='';
+function countPlan(){
+ const [route,key,mode]=getRoute(), now=route==='view'&&id(key)?key:'';
+ if(now&&now!==counted)count('Plan opened',{plan:key+'-'+lang,from:solo?'marathon site':'app'});
+ counted=now;
+}
 let at=getRoute()[0];
 function navigate(){
+ countPlan();
  const from=at, planPage=x=>x==='view'||x==='calendar';
  at=getRoute()[0];
  week=0;rest=false;method='subscribe';provider='';
@@ -439,6 +461,13 @@ function go(hash){
  else location.hash=hash;
 }
 window.addEventListener('hashchange',navigate);
+// PDF downloads and calendar buttons.
+function countLink(a){
+ const pdf=a.hasAttribute('download')&&a.href.match(/(\d+-\w+-\w\w)\.pdf$/), key=getRoute()[1]+'-'+lang;
+ if(pdf)count('PDF downloaded',{plan:pdf[1]});
+ else if(a.closest('.settings')&&/\.ics$/.test(a.pathname))count('Calendar added',{plan:key,to:a.hasAttribute('download')?'File':providers[provider]||'Other'});
+ else if(a.closest('.provider-steps')&&/calendar\.google|outlook\./.test(a.host))count('Calendar added',{plan:key,to:providers[provider]});
+}
 // Puts the chosen distance in the address, so going back or reloading shows the same plans.
 function rememberDistance(){
  const url=new URL(location.href);url.hash='plans/'+distance;history.replaceState(null,'',url);
@@ -447,6 +476,7 @@ document.addEventListener('click',e=>{
  const target=e.target.closest('button,a');
  if(!target)return;
  if(target.tagName==='A'){
+  countLink(target);
   if(target.target)return;
   if(target.hash && !e.metaKey && !e.ctrlKey && !e.shiftKey){e.preventDefault();if(target.closest('.catalogue'))rememberDistance();go(target.hash)}
   return;
@@ -477,6 +507,9 @@ document.addEventListener('click',e=>{
  }
  if(action==='next' || action==='back'|| action==='restart'){
   if(action==='next' && finder.choice!==null){finder.answers.push(finder.choice);finder.choice=null;
+   const a=finder.answers;
+   if(a.length===1)count('Finder started',{distance:distances[a[0]]+' km'});
+   if(a.length===3)count('Finder result',{answers:answersInEnglish(a),plan:match(a).main.key+'-'+lang});
    if(finder.answers.length===1){distance=distances[finder.answers[0]];}
   }
   if(action==='back')finder.choice=finder.answers.pop();
@@ -491,6 +524,7 @@ document.addEventListener('click',e=>{
   return;
  }
  if(action==='copy'){
+  count('Calendar added',{plan:getRoute()[1]+'-'+lang,to:'Copied address'});
   const code=app.querySelector('.provider-steps code'), done=()=>{target.textContent=t('Adrese nokopēta','Address copied')};
   // Without clipboard access, select the address so it can be copied by hand.
   const select=()=>getSelection().selectAllChildren(code);
@@ -514,5 +548,6 @@ document.addEventListener('keydown',e=>{
 });
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 display();
+countPlan();
 // The finder page starts at its top, also when it is opened straight from the marathon site.
 document.fonts.ready.then(()=>{const [route]=getRoute();if(location.hash)jump(route==='finder'?'top':route)});
